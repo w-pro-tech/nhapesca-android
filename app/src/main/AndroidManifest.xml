@@ -11,16 +11,79 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.NhaPesca">
+        <!-- Entrada -->
         <activity
-            android:name=".MainActivity"
-            android:exported="true"
-            android:windowSoftInputMode="adjustResize">
+            android:name=".auth.SplashActivity"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".auth.OnboardingActivity" />
+        <activity
+            android:name=".auth.LoginActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".auth.CriarContaActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Vendedor (Comerciante) -->
+        <!-- Cliente -->
+        <activity android:name=".cliente.MercadoActivity" />
+        <activity android:name=".cliente.DetalhesPescadoActivity" />
+        <activity
+            android:name=".cliente.FazerEncomendaActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".cliente.PagamentoActivity" />
+        <activity android:name=".cliente.PagamentoRecusadoActivity" />
+        <activity android:name=".cliente.AcompanharEntregaActivity" />
+        <activity android:name=".cliente.MinhasEncomendasActivity" />
+        <activity android:name=".cliente.PedidoEnviadoActivity" />
+        <activity android:name=".cliente.EntregaRecebidaActivity" />
+        <activity
+            android:name=".cliente.RastrearActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".cliente.PerfilClienteActivity" />
+        <!-- Pescador -->
+        <activity android:name=".pescador.InicioPescadorActivity" />
+        <activity android:name=".pescador.ViagensActivity" />
+        <activity android:name=".pescador.EmbarcacoesActivity" />
+        <activity
+            android:name=".pescador.RegistarEmbarcacaoActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".pescador.NovaViagemActivity" />
+        <activity android:name=".pescador.ViagemEmCursoActivity" />
+        <activity android:name=".pescador.TerminarViagemActivity" />
+        <activity
+            android:name=".pescador.RegistarCapturaActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".pescador.PerfilPescadorActivity" />
+        <activity
+            android:name=".pescador.RastrearPescadorActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".vendedor.LotesActivity" />
+        <activity
+            android:name=".vendedor.PublicarLoteActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".vendedor.DetalhesLoteActivity" />
+        <activity android:name=".vendedor.EncomendasRecebidasActivity" />
+        <activity android:name=".vendedor.DetalhesEncomendaActivity" />
+        <activity android:name=".vendedor.RegistarVendaActivity" />
+        <activity
+            android:name=".vendedor.EmitirReciboActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".vendedor.ComprovativoActivity" />
+        <activity android:name=".vendedor.VendasActivity" />
+        <activity
+            android:name=".vendedor.RastrearVendedorActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".vendedor.RejeitarEncomendaActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".vendedor.PerfilVendedorActivity" />
+
     </application>
 
 </manifest>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Id da raiz de todos os ecrãs (usado por BaseActivity). -->
+    <item name="raiz" type="id" />
+    <!-- Faixa azul sob a barra de estado nos ecrãs sem cabeçalho. -->
+    <item name="barra_estado" type="id" />
+</resources>

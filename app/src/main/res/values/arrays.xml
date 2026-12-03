@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Opções de exemplo dos Spinners (ecrãs de baixa fidelidade).
+     Quando houver Firebase, as listas dinâmicas (espécies, capturas) passam a vir da base de dados. -->
+<resources>
+    <string-array name="especies">
+        <item>Atum-albacora</item>
+        <item>Garoupa</item>
+        <item>Cavala</item>
+        <item>Pargo</item>
+        <item>Serra</item>
+        <item>Barracuda</item>
+    </string-array>
+    <string-array name="destinos_captura">
+        <item>Venda</item>
+        <item>Consumo próprio</item>
+        <item>Doação</item>
+    </string-array>
+    <string-array name="ilhas">
+        <item>Santiago</item>
+        <item>São Vicente</item>
+        <item>Sal</item>
+        <item>Fogo</item>
+        <item>Santo Antão</item>
+        <item>Boa Vista</item>
+        <item>Maio</item>
+        <item>São Nicolau</item>
+        <item>Brava</item>
+    </string-array>
+    <string-array name="capturas_disponiveis">
+        <item>Atum · VIA-024 · 50 kg</item>
+        <item>Cavala · VIA-025 · 35 kg</item>
+        <item>Garoupa · VIA-026 · 55 kg</item>
+    </string-array>
+    <string-array name="tipos_lote">
+        <item>Fracionada · Mínimo 1 kg</item>
+        <item>Lote inteiro</item>
+    </string-array>
+    <string-array name="metodos_conservacao">
+        <item>Gelo picado</item>
+        <item>Salmoura</item>
+        <item>Congelado</item>
+    </string-array>
+    <string-array name="motivos_rejeicao">
+        <item>Quantidade indisponível</item>
+        <item>Preço alterado</item>
+        <item>Fora da zona de entrega</item>
+        <item>Outro</item>
+    </string-array>
+    <string-array name="tipos_cliente">
+        <item>Empresa / Restaurante</item>
+        <item>Consumidor final</item>
+        <item>Hotel</item>
+        <item>Mercado</item>
+    </string-array>
+</resources>
