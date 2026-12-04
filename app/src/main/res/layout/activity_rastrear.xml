@@ -26,14 +26,52 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:padding="20dp"
+                android:padding="16dp"
                 android:background="@drawable/bg_scanner"
                 android:orientation="vertical">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp">
+
+                    <ImageView
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_gravity="start"
+                        android:padding="11dp"
+                        android:background="@drawable/bg_scanner_botao"
+                        android:src="@drawable/ic_lanterna"
+                        android:contentDescription="Lanterna"
+                        app:tint="@color/white" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:paddingHorizontal="14dp"
+                        android:paddingVertical="7dp"
+                        android:background="@drawable/bg_scanner_texto"
+                        android:text="●  Sensor de Lota Ativo"
+                        android:textColor="@color/white"
+                        android:textSize="12sp" />
+
+                    <ImageView
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_gravity="end"
+                        android:padding="11dp"
+                        android:background="@drawable/bg_scanner_botao"
+                        android:src="@drawable/ic_galeria"
+                        android:contentDescription="Galeria"
+                        app:tint="@color/white" />
+
+                </FrameLayout>
 
                 <ImageView
                     android:layout_width="64dp"
                     android:layout_height="64dp"
                     android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="16dp"
                     android:src="@drawable/ic_rastrear"
                     android:importantForAccessibility="no"
                     app:tint="#9AA0D0" />
@@ -46,74 +84,111 @@
                     android:paddingVertical="12dp"
                     android:background="@drawable/bg_scanner_texto"
                     android:gravity="center"
-                    android:text="Aponte para o código QR na etiqueta da lota"
+                    android:text="Aponte para o código QR ou código de barras na etiqueta da lota"
                     android:textColor="@color/white"
                     android:textSize="14sp" />
-
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:gravity="center_vertical"
-                android:orientation="horizontal">
-
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_height="52dp"
-                    android:layout_weight="1"
-                    android:paddingHorizontal="14dp"
-                    android:background="@drawable/bg_input"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical">
-
-                    <ImageView
-                        android:layout_width="22dp"
-                        android:layout_height="22dp"
-                        android:src="@drawable/ic_pesquisa"
-                        android:importantForAccessibility="no"
-                        app:tint="#3F51D6" />
-
-                    <EditText
-                        android:id="@+id/campo_lote"
-                        android:layout_width="0dp"
-                        android:layout_height="match_parent"
-                        android:layout_weight="1"
-                        android:layout_marginStart="10dp"
-                        android:background="@null"
-                        android:hint="Código do lote"
-                        android:textSize="16sp"
-                        android:inputType="textCapCharacters"
-                        android:maxLines="1" />
-
-                </LinearLayout>
-
-                <androidx.appcompat.widget.AppCompatButton
-                    android:id="@+id/btn_consultar"
-                    android:layout_width="wrap_content"
-                    android:layout_height="52dp"
-                    android:layout_marginStart="10dp"
-                    android:minWidth="0dp"
-                    android:minHeight="0dp"
-                    android:paddingHorizontal="16dp"
-                    android:background="@drawable/bg_botao_primario"
-                    android:text="Consultar"
-                    android:textColor="@color/white"
-                    android:textSize="14sp"
-                    android:textStyle="bold"
-                    android:textAllCaps="false" />
 
             </LinearLayout>
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="24dp"
-                android:text="Consultas recentes"
+                android:layout_marginTop="18dp"
+                android:text="#  Ou digite o código de lote"
                 android:textColor="@color/texto"
-                android:textSize="16sp"
+                android:textSize="14sp"
                 android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:paddingHorizontal="14dp"
+                android:background="@drawable/bg_input"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_pesquisa"
+                    android:importantForAccessibility="no"
+                    app:tint="#3F51D6" />
+
+                <EditText
+                    android:id="@+id/campo_lote"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginStart="10dp"
+                    android:background="@null"
+                    android:hint="Código do lote"
+                    android:textSize="16sp"
+                    android:inputType="textCapCharacters"
+                    android:maxLines="1" />
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_fechar"
+                    android:contentDescription="Limpar"
+                    app:tint="@color/texto_suave" />
+
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_consultar"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_botao_primario"
+                android:text="Consultar Lote"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textAllCaps="false" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Consultas recentes"
+                    android:textColor="@color/texto"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="2dp"
+                    android:background="@drawable/bg_badge_azul"
+                    android:text="1"
+                    android:textColor="@color/azul"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Limpar"
+                    android:textColor="#3F51D6"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
 
             <LinearLayout
                 android:id="@+id/card_recente"
@@ -122,41 +197,98 @@
                 android:layout_marginTop="12dp"
                 android:padding="16dp"
                 android:background="@drawable/bg_card"
-                android:orientation="vertical"
+                android:orientation="horizontal"
                 android:clickable="true"
                 android:focusable="true">
 
                 <LinearLayout
-                    android:layout_width="match_parent"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical">
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:paddingHorizontal="10dp"
+                            android:paddingVertical="4dp"
+                            android:background="@drawable/bg_caixa_info"
+                            android:text="LOTE-2026-0412"
+                            android:textColor="@color/azul"
+                            android:textSize="13sp"
+                            android:textStyle="bold" />
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1" />
+
+                        <ImageView
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            android:src="@drawable/ic_relogio"
+                            android:importantForAccessibility="no"
+                            app:tint="#3F51D6" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="4dp"
+                            android:text="Há 6 horas"
+                            android:textColor="@color/texto_suave"
+                            android:textSize="13sp" />
+
+                    </LinearLayout>
 
                     <TextView
-                        android:layout_width="0dp"
+                        android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="LOTE-2026-0412"
-                        android:textColor="@color/azul"
-                        android:textSize="16sp"
+                        android:layout_marginTop="8dp"
+                        android:text="Atum Albacora Fresco"
+                        android:textColor="@color/texto"
+                        android:textSize="18sp"
                         android:textStyle="bold" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
+                    <LinearLayout
+                        android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:text="Há 6 horas"
-                        android:textColor="@color/texto_suave"
-                        android:textSize="13sp" />
+                        android:layout_marginTop="4dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:src="@drawable/ic_barcos"
+                            android:importantForAccessibility="no"
+                            app:tint="#3F51D6" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:text="Estrela do Mar · Mindelo"
+                            android:textColor="@color/texto_suave"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
 
                 </LinearLayout>
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:text="Atum Albacora Fresco · Porto Grande"
-                    android:textColor="@color/texto_suave"
-                    android:textSize="14sp" />
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_marginStart="8dp"
+                    android:rotation="-90"
+                    android:src="@drawable/ic_chevron_baixo"
+                    android:importantForAccessibility="no"
+                    app:tint="@color/texto_suave" />
 
             </LinearLayout>
 

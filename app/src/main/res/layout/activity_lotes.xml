@@ -106,10 +106,17 @@
                         android:layout_weight="1"
                         android:layout_marginStart="10dp"
                         android:background="@null"
-                        android:hint="Pesquisar..."
+                        android:hint="Procurar por espécie ou código..."
                         android:textSize="15sp"
                         android:inputType="text"
                         android:maxLines="1" />
+
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:src="@drawable/ic_rastrear"
+                        android:contentDescription="Ler QR"
+                        app:tint="@color/texto_suave" />
 
                 </LinearLayout>
 
@@ -302,69 +309,6 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:text="400 CVE / kg"
-                    android:textColor="@color/azul"
-                    android:textSize="24sp"
-                    android:textStyle="bold" />
-
-            </LinearLayout>
-
-            <LinearLayout
-                android:id="@+id/card_lote_3"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="14dp"
-                android:padding="16dp"
-                android:background="@drawable/bg_card"
-                android:orientation="vertical"
-                android:clickable="true"
-                android:focusable="true">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical">
-
-                    <View
-                        android:layout_width="0dp"
-                        android:layout_height="1dp"
-                        android:layout_weight="1" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:paddingHorizontal="12dp"
-                        android:paddingVertical="5dp"
-                        android:background="@drawable/bg_badge_azul"
-                        android:text="●  Disponível"
-                        android:textColor="@color/azul"
-                        android:textSize="13sp"
-                        android:textStyle="bold" />
-
-                </LinearLayout>
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="6dp"
-                    android:text="Garoupa"
-                    android:textColor="@color/texto"
-                    android:textSize="22sp"
-                    android:textStyle="bold" />
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:text="NP-2026-0044 · 55 kg disponíveis"
-                    android:textColor="@color/texto_suave"
-                    android:textSize="14sp" />
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="1 200 CVE / kg"
                     android:textColor="@color/azul"
                     android:textSize="24sp"
                     android:textStyle="bold" />

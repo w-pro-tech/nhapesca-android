@@ -97,7 +97,7 @@
                         android:paddingHorizontal="22dp"
                         android:background="@drawable/bg_chip_ativo"
                         android:gravity="center"
-                        android:text="Todas (2)"
+                        android:text="Todas (18)"
                         android:textColor="@color/white"
                         android:textSize="15sp" />
 
@@ -121,7 +121,7 @@
                         android:paddingHorizontal="22dp"
                         android:background="@drawable/bg_chip"
                         android:gravity="center"
-                        android:text="Concluídas (1)"
+                        android:text="Concluídas (17)"
                         android:textColor="@color/texto"
                         android:textSize="15sp" />
 
@@ -129,19 +129,111 @@
 
             </HorizontalScrollView>
 
-            <TextView
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:text="1 em curso  ·  4.820 kg este mês"
-                android:textColor="@color/texto_suave"
-                android:textSize="14sp" />
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:padding="12dp"
+                    android:background="@drawable/bg_card"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:padding="9dp"
+                        android:background="@drawable/bg_caixa_info"
+                        android:src="@drawable/ic_barcos"
+                        android:importantForAccessibility="no"
+                        app:tint="#3F51D6" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="ATIVAS NA COSTA"
+                            android:textColor="@color/texto_suave"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="1 Embarcação"
+                            android:textColor="@color/texto"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="12dp"
+                    android:layout_height="1dp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:padding="12dp"
+                    android:background="@drawable/bg_card"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:padding="9dp"
+                        android:background="@drawable/bg_caixa_info"
+                        android:src="@drawable/ic_lotes"
+                        android:importantForAccessibility="no"
+                        app:tint="#F5A800" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="TOTAL MÊS (FEV)"
+                            android:textColor="@color/texto_suave"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="4.820 kg"
+                            android:textColor="@color/texto"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
 
             <LinearLayout
                 android:id="@+id/card_viagem_1"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
+                android:layout_marginTop="14dp"
                 android:padding="16dp"
                 android:background="@drawable/bg_card"
                 android:orientation="vertical">
@@ -153,46 +245,115 @@
                     android:gravity="center_vertical">
 
                     <TextView
-                        android:layout_width="0dp"
+                        android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="Estrela do Mar"
-                        android:textColor="@color/texto"
+                        android:text="#VG-2026-083"
+                        android:textColor="@color/azul"
                         android:textSize="16sp"
                         android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="285 kg"
-                        android:textColor="@color/azul"
-                        android:textSize="18sp"
+                        android:layout_marginStart="8dp"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="3dp"
+                        android:background="@drawable/bg_badge_azul"
+                        android:text="Em curso"
+                        android:textColor="#3F51D6"
+                        android:textSize="12sp"
                         android:textStyle="bold" />
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="21 Fev 2026"
+                        android:textColor="@color/texto_suave"
+                        android:textSize="13sp" />
 
                 </LinearLayout>
 
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
+                    android:layout_marginTop="12dp"
                     android:orientation="horizontal"
                     android:gravity="center_vertical">
 
-                    <TextView
+                    <LinearLayout
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="21 Fev · Zona A"
-                        android:textColor="@color/texto_suave"
-                        android:textSize="14sp" />
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Estrela do Mar"
+                            android:textColor="@color/texto"
+                            android:textSize="20sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Matrícula: SV-4029-A"
+                            android:textColor="@color/texto_suave"
+                            android:textSize="13sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="end">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="285 kg"
+                            android:textColor="@color/texto"
+                            android:textSize="20sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="desembarcado"
+                            android:textColor="@color/texto_suave"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:src="@drawable/ic_viagens"
+                        android:importantForAccessibility="no"
+                        app:tint="@color/texto_suave" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="●  Em curso"
-                        android:textColor="#3F51D6"
-                        android:textSize="14sp"
-                        android:textStyle="bold" />
+                        android:layout_marginStart="6dp"
+                        android:text="Zona A — Canal de São Vicente"
+                        android:textColor="@color/texto"
+                        android:textSize="14sp" />
 
                 </LinearLayout>
 
@@ -202,7 +363,7 @@
                 android:id="@+id/card_viagem_2"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
+                android:layout_marginTop="14dp"
                 android:padding="16dp"
                 android:background="@drawable/bg_card"
                 android:orientation="vertical">
@@ -214,46 +375,115 @@
                     android:gravity="center_vertical">
 
                     <TextView
-                        android:layout_width="0dp"
+                        android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="Voz di povo"
-                        android:textColor="@color/texto"
+                        android:text="#VG-2026-082"
+                        android:textColor="@color/azul"
                         android:textSize="16sp"
                         android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="190 kg"
-                        android:textColor="@color/azul"
-                        android:textSize="18sp"
+                        android:layout_marginStart="8dp"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="3dp"
+                        android:background="@drawable/bg_badge_verde"
+                        android:text="Concluída"
+                        android:textColor="@color/verde"
+                        android:textSize="12sp"
                         android:textStyle="bold" />
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="18 Fev 2026"
+                        android:textColor="@color/texto_suave"
+                        android:textSize="13sp" />
 
                 </LinearLayout>
 
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
+                    android:layout_marginTop="12dp"
                     android:orientation="horizontal"
                     android:gravity="center_vertical">
 
-                    <TextView
+                    <LinearLayout
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="18 Fev · Zona C"
-                        android:textColor="@color/texto_suave"
-                        android:textSize="14sp" />
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Voz di povo"
+                            android:textColor="@color/texto"
+                            android:textSize="20sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Matrícula: SV-1108-B"
+                            android:textColor="@color/texto_suave"
+                            android:textSize="13sp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="end">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="190 kg"
+                            android:textColor="@color/texto"
+                            android:textSize="20sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="desembarcado"
+                            android:textColor="@color/texto_suave"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:src="@drawable/ic_viagens"
+                        android:importantForAccessibility="no"
+                        app:tint="@color/texto_suave" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="✔  Concluída"
-                        android:textColor="@color/verde"
-                        android:textSize="14sp"
-                        android:textStyle="bold" />
+                        android:layout_marginStart="6dp"
+                        android:text="Zona C — Baía das Gatas"
+                        android:textColor="@color/texto"
+                        android:textSize="14sp" />
 
                 </LinearLayout>
 
