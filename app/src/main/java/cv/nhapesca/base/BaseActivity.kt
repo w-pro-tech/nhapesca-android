@@ -102,15 +102,6 @@ abstract class BaseActivity : AppCompatActivity() {
         }
     }
 
-    /** Pinta o chip [ativo] de azul escuro e os restantes de branco (filtros). */
-    protected fun selecionarChip(chips: List<TextView>, ativo: TextView) {
-        chips.forEach { chip ->
-            val este = chip == ativo
-            chip.setBackgroundResource(if (este) R.drawable.bg_chip_ativo else R.drawable.bg_chip)
-            chip.setTextColor(ContextCompat.getColor(this, if (este) R.color.white else R.color.texto))
-        }
-    }
-
     /** Converte dp em píxeis. */
     protected fun dp(valor: Int): Int = (valor * resources.displayMetrics.density).toInt()
 }

@@ -13,8 +13,6 @@ class NovaViagemActivity : BaseActivity() {
         setContentView(R.layout.activity_nova_viagem)
         configurarCabecalhoVoltar("Nova viagem")
 
-        // Lógica (equipa): hora de partida (txt_partida) e tripulação com − / + (btn_menos, btn_mais).
-
         findViewById<View>(R.id.btn_iniciar_viagem).setOnClickListener {
             startActivity(Intent(this, ViagemEmCursoActivity::class.java))
             finish()

@@ -13,8 +13,6 @@ class DetalhesPescadoActivity : BaseActivity() {
         setContentView(R.layout.activity_detalhes_pescado)
         configurarCabecalhoVoltar("Detalhes do Pescado")
 
-        // Lógica (equipa): dados do lote e botões − / + da quantidade (btn_menos, btn_mais).
-
         findViewById<View>(R.id.btn_encomendar).setOnClickListener {
             startActivity(Intent(this, FazerEncomendaActivity::class.java))
         }

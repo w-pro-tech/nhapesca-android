@@ -3,13 +3,9 @@ package cv.nhapesca.vendedor
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
-import android.widget.TextView
 import cv.nhapesca.R
 
-/**
- * V4 Encomendas recebidas (separador Pedidos).
- * "Aceitar" e tocar no cartão abrem o V5, "Rejeitar" abre o V11.
- */
+/** V4 Encomendas recebidas (separador Pedidos): abre o V5 (detalhes) ou o V11 (rejeitar). */
 class EncomendasRecebidasActivity : VendedorBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -23,13 +19,5 @@ class EncomendasRecebidasActivity : VendedorBaseActivity() {
         listOf(R.id.btn_rejeitar_1, R.id.btn_rejeitar_2).forEach { id ->
             findViewById<View>(id).setOnClickListener { startActivity(Intent(this, RejeitarEncomendaActivity::class.java)) }
         }
-
-        // Lógica (equipa): lista de encomendas, filtro por estado pelos chips e aviso txt_vazio.
-        val chips = listOf(
-            findViewById<TextView>(R.id.chip_pendentes),
-            findViewById<TextView>(R.id.chip_atendimento),
-            findViewById<TextView>(R.id.chip_entregues),
-        )
-        chips.forEach { chip -> chip.setOnClickListener { selecionarChip(chips, chip) } }
     }
 }

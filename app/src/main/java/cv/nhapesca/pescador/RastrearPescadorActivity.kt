@@ -2,7 +2,6 @@ package cv.nhapesca.pescador
 
 import android.os.Bundle
 import cv.nhapesca.R
-import cv.nhapesca.base.ligarRastreio
 
 /**
  * Separador Rastrear da barra do Pescador. Não há maquete própria: reutiliza o layout do C9
@@ -14,6 +13,5 @@ class RastrearPescadorActivity : PescadorBaseActivity() {
         setContentView(R.layout.activity_rastrear)
         configurarCabecalho("Rastreabilidade", "NhaPesca - Mar de Cabo Verde")
         configurarBarraPescador(RASTREAR)
-        ligarRastreio()
     }
 }
