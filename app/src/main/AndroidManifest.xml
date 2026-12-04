@@ -26,6 +26,9 @@
             android:name=".auth.LoginActivity"
             android:windowSoftInputMode="adjustResize" />
         <activity
+            android:name=".auth.EscolherPerfilActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
             android:name=".auth.CriarContaActivity"
             android:windowSoftInputMode="adjustResize" />
 
@@ -45,6 +48,7 @@
         <activity
             android:name=".cliente.RastrearActivity"
             android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".base.ResultadoRastreioActivity" />
         <activity android:name=".cliente.PerfilClienteActivity" />
         <!-- Pescador -->
         <activity android:name=".pescador.InicioPescadorActivity" />
@@ -59,10 +63,9 @@
         <activity
             android:name=".pescador.RegistarCapturaActivity"
             android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".pescador.DetalhesEmbarcacaoActivity" />
+        <activity android:name=".pescador.DetalhesViagemActivity" />
         <activity android:name=".pescador.PerfilPescadorActivity" />
-        <activity
-            android:name=".pescador.RastrearPescadorActivity"
-            android:windowSoftInputMode="adjustResize" />
         <activity android:name=".vendedor.LotesActivity" />
         <activity
             android:name=".vendedor.PublicarLoteActivity"

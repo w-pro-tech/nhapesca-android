@@ -13,6 +13,11 @@ class EmbarcacoesActivity : PescadorBaseActivity() {
         configurarCabecalho("Embarcações", "NhaPesca", "FROTA")
         configurarBarraPescador(BARCOS)
 
+        listOf(R.id.card_1 to 0, R.id.btn_detalhes_1 to 0, R.id.card_2 to 1, R.id.btn_detalhes_2 to 1)
+            .forEach { (id, indice) ->
+                findViewById<View>(id).setOnClickListener { DetalhesEmbarcacaoActivity.abrir(this, indice) }
+            }
+
         findViewById<View>(R.id.btn_registar_embarcacao).setOnClickListener {
             startActivity(Intent(this, RegistarEmbarcacaoActivity::class.java))
         }

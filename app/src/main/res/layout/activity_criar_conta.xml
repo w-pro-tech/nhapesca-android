@@ -58,141 +58,15 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:text="Selecione o seu perfil"
-                android:textColor="@color/texto"
-                android:textSize="22sp"
+                android:text="Passo 2 de 2"
+                android:textColor="#3F51D6"
+                android:textSize="13sp"
                 android:textStyle="bold" />
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="6dp"
-                android:text="Escolha o seu perfil para aceder aos serviços da lota e pescas de Cabo Verde."
-                android:textColor="@color/texto_suave"
-                android:textSize="15sp" />
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="18dp"
-                android:orientation="horizontal">
-
-            <LinearLayout
-                android:id="@+id/card_pescador"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:background="@drawable/bg_perfil_card"
-                android:gravity="center_horizontal"
-                android:orientation="vertical"
-                android:paddingHorizontal="8dp"
-                android:paddingVertical="18dp">
-
-                <LinearLayout
-                    android:id="@+id/icone_pescador"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
-                    android:background="@drawable/bg_perfil_icone"
-                    android:gravity="center">
-
-                    <ImageView
-                        android:layout_width="26dp"
-                        android:layout_height="26dp"
-                        android:importantForAccessibility="no"
-                        android:src="@drawable/ic_barcos"
-                        app:tint="@color/white" />
-                </LinearLayout>
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:text="Pescador"
-                    android:textColor="@color/texto"
-                    android:textSize="15sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:id="@+id/card_comerciante"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="10dp"
-                android:layout_weight="1"
-                android:background="@drawable/bg_perfil_card"
-                android:gravity="center_horizontal"
-                android:orientation="vertical"
-                android:paddingHorizontal="8dp"
-                android:paddingVertical="18dp">
-
-                <LinearLayout
-                    android:id="@+id/icone_comerciante"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
-                    android:background="@drawable/bg_perfil_icone"
-                    android:gravity="center">
-
-                    <ImageView
-                        android:layout_width="26dp"
-                        android:layout_height="26dp"
-                        android:importantForAccessibility="no"
-                        android:src="@drawable/ic_mercado"
-                        app:tint="@color/white" />
-                </LinearLayout>
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:text="Comerciante"
-                    android:textColor="@color/texto"
-                    android:textSize="15sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:id="@+id/card_cliente"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="10dp"
-                android:layout_weight="1"
-                android:background="@drawable/bg_perfil_card"
-                android:gravity="center_horizontal"
-                android:orientation="vertical"
-                android:paddingHorizontal="8dp"
-                android:paddingVertical="18dp">
-
-                <LinearLayout
-                    android:id="@+id/icone_cliente"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
-                    android:background="@drawable/bg_perfil_icone"
-                    android:gravity="center">
-
-                    <ImageView
-                        android:layout_width="26dp"
-                        android:layout_height="26dp"
-                        android:importantForAccessibility="no"
-                        android:src="@drawable/ic_sacola"
-                        app:tint="@color/white" />
-                </LinearLayout>
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:text="Cliente"
-                    android:textColor="@color/texto"
-                    android:textSize="15sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
-
-            </LinearLayout>
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="24dp"
+                android:layout_marginTop="4dp"
                 android:text="Dados de acesso"
                 android:textColor="@color/texto"
                 android:textSize="22sp"

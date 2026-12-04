@@ -84,7 +84,11 @@
                             android:layout_height="wrap_content"
                             android:text="SAÍDA / DURAÇÃO"
                             android:textColor="@color/texto_suave"
-                            android:textSize="14sp" />
+                            android:maxLines="1"
+                android:ellipsize="end"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="9sp"
+                app:autoSizeMaxTextSize="14sp" />
 
                         <TextView
                             android:layout_width="match_parent"
@@ -108,7 +112,11 @@
                             android:layout_height="wrap_content"
                             android:text="RETORNO PREVISTO"
                             android:textColor="@color/texto_suave"
-                            android:textSize="14sp" />
+                            android:maxLines="1"
+                android:ellipsize="end"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="9sp"
+                app:autoSizeMaxTextSize="14sp" />
 
                         <TextView
                             android:layout_width="match_parent"
@@ -171,7 +179,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginEnd="10dp"
-                    android:padding="14dp"
+                    android:padding="10dp"
                     android:background="@drawable/bg_card"
                     android:orientation="vertical">
 
@@ -181,7 +189,11 @@
                         android:gravity="center"
                         android:text="Viagens Mês"
                         android:textColor="@color/texto_suave"
-                        android:textSize="13sp" />
+                        android:maxLines="1"
+                android:ellipsize="end"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="9sp"
+                app:autoSizeMaxTextSize="13sp" />
 
                     <TextView
                         android:layout_width="match_parent"
@@ -190,7 +202,11 @@
                         android:gravity="center"
                         android:text="14"
                         android:textColor="@color/texto"
-                        android:textSize="24sp"
+                        android:maxLines="1"
+                android:ellipsize="end"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeMaxTextSize="24sp"
                         android:textStyle="bold" />
 
                 </LinearLayout>
@@ -200,7 +216,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginEnd="10dp"
-                    android:padding="14dp"
+                    android:padding="10dp"
                     android:background="@drawable/bg_card"
                     android:orientation="vertical">
 
@@ -210,7 +226,11 @@
                         android:gravity="center"
                         android:text="Pescado"
                         android:textColor="@color/texto_suave"
-                        android:textSize="13sp" />
+                        android:maxLines="1"
+                android:ellipsize="end"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="9sp"
+                app:autoSizeMaxTextSize="13sp" />
 
                     <TextView
                         android:layout_width="match_parent"
@@ -219,7 +239,11 @@
                         android:gravity="center"
                         android:text="680 kg"
                         android:textColor="@color/texto"
-                        android:textSize="24sp"
+                        android:maxLines="1"
+                android:ellipsize="end"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeMaxTextSize="24sp"
                         android:textStyle="bold" />
 
                 </LinearLayout>
@@ -228,7 +252,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:padding="14dp"
+                    android:padding="10dp"
                     android:background="@drawable/bg_card"
                     android:orientation="vertical">
 
@@ -238,7 +262,11 @@
                         android:gravity="center"
                         android:text="Capacidade"
                         android:textColor="@color/texto_suave"
-                        android:textSize="13sp" />
+                        android:maxLines="1"
+                android:ellipsize="end"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="9sp"
+                app:autoSizeMaxTextSize="13sp" />
 
                     <TextView
                         android:layout_width="match_parent"
@@ -247,7 +275,11 @@
                         android:gravity="center"
                         android:text="42%"
                         android:textColor="@color/texto"
-                        android:textSize="24sp"
+                        android:maxLines="1"
+                android:ellipsize="end"
+                app:autoSizeTextType="uniform"
+                app:autoSizeMinTextSize="14sp"
+                app:autoSizeMaxTextSize="24sp"
                         android:textStyle="bold" />
 
                 </LinearLayout>

@@ -22,7 +22,7 @@ class LoginActivity : BaseActivity() {
         findViewById<View>(R.id.btn_entrar).setOnClickListener { entrar(MercadoActivity::class.java) }
 
         findViewById<View>(R.id.btn_criar_conta).setOnClickListener {
-            startActivity(Intent(this, CriarContaActivity::class.java))
+            startActivity(Intent(this, EscolherPerfilActivity::class.java))
         }
     }
 

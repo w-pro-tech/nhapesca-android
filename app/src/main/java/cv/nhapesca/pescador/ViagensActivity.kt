@@ -13,6 +13,10 @@ class ViagensActivity : PescadorBaseActivity() {
         configurarCabecalho("Viagens", "NhaPesca - Registo Marítimo CV", "Histórico e Rastreio")
         configurarBarraPescador(VIAGENS)
 
+        listOf(R.id.card_viagem_1 to 0, R.id.card_viagem_2 to 1).forEach { (id, indice) ->
+            findViewById<View>(id).setOnClickListener { DetalhesViagemActivity.abrir(this, indice) }
+        }
+
         findViewById<View>(R.id.btn_nova_viagem).setOnClickListener {
             startActivity(Intent(this, NovaViagemActivity::class.java))
         }

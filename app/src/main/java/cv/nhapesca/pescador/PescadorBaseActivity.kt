@@ -11,7 +11,6 @@ abstract class PescadorBaseActivity : BaseActivity() {
         Separador("Início", R.drawable.ic_inicio, InicioPescadorActivity::class.java),
         Separador("Viagens", R.drawable.ic_viagens, ViagensActivity::class.java),
         Separador("Barcos", R.drawable.ic_barcos, EmbarcacoesActivity::class.java),
-        Separador("Rastrear", R.drawable.ic_rastrear, RastrearPescadorActivity::class.java),
         Separador("Perfil", R.drawable.ic_perfil, PerfilPescadorActivity::class.java),
     )
 
@@ -21,7 +20,6 @@ abstract class PescadorBaseActivity : BaseActivity() {
         const val INICIO = 0
         const val VIAGENS = 1
         const val BARCOS = 2
-        const val RASTREAR = 3
-        const val PERFIL = 4
+        const val PERFIL = 3
     }
 }
