@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.auth.LoginActivity
 
-/** V12 O meu perfil (separador Perfil). "Terminar sessão" volta ao Login e limpa o histórico. */
+/** V12 O meu perfil. */
 class PerfilVendedorActivity : VendedorBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

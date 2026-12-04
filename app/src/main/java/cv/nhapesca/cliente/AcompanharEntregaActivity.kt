@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** C5 Acompanhar entrega: "Confirmar receção" abre o C8. */
+/** C5 Acompanhar entrega. */
 class AcompanharEntregaActivity : BaseActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {

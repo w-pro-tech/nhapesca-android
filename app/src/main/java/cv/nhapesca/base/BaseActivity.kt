@@ -25,7 +25,6 @@ data class Separador(val rotulo: String, val icone: Int, val destino: Class<*>)
  */
 abstract class BaseActivity : AppCompatActivity() {
 
-    /** Depois de definir o layout, ajusta as margens das barras do sistema. */
     override fun setContentView(layoutResID: Int) {
         super.setContentView(layoutResID)
         val raiz = findViewById<View>(R.id.raiz)
@@ -50,7 +49,6 @@ abstract class BaseActivity : AppCompatActivity() {
         }
     }
 
-    /** Escreve título, subtítulo e (opcional) etiqueta de perfil no cabeçalho. */
     protected fun configurarCabecalho(titulo: String, subtitulo: String, perfil: String? = null) {
         findViewById<TextView>(R.id.cab_titulo).text = titulo
         findViewById<TextView>(R.id.cab_subtitulo).text = subtitulo
@@ -60,16 +58,11 @@ abstract class BaseActivity : AppCompatActivity() {
         }
     }
 
-    /** Cabeçalho dos ecrãs de detalhe (header_voltar): título e seta que fecha o ecrã. */
     protected fun configurarCabecalhoVoltar(titulo: String) {
         findViewById<TextView>(R.id.cab_titulo).text = titulo
         findViewById<View>(R.id.cab_voltar).setOnClickListener { finish() }
     }
 
-    /**
-     * Liga a barra inferior: [separadores] (até 5) e o índice do [selecionado].
-     * Tocar num separador abre a Activity de destino, sem animação.
-     */
     protected fun configurarBarra(separadores: List<Separador>, selecionado: Int) {
         val ids = listOf(R.id.tab_1, R.id.tab_2, R.id.tab_3, R.id.tab_4, R.id.tab_5)
         ids.forEachIndexed { i, id ->
@@ -102,6 +95,5 @@ abstract class BaseActivity : AppCompatActivity() {
         }
     }
 
-    /** Converte dp em píxeis. */
     protected fun dp(valor: Int): Int = (valor * resources.displayMetrics.density).toInt()
 }

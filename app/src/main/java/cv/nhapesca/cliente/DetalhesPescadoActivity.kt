@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** C2 Detalhes do pescado: "Encomendar" abre o C3. */
+/** C2 Detalhes do pescado. */
 class DetalhesPescadoActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

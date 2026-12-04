@@ -24,7 +24,6 @@
             android:orientation="vertical"
             android:padding="20dp">
 
-            <!-- Topo: seta de voltar + título -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -50,7 +49,6 @@
                     android:textSize="22sp"
                     android:textStyle="bold" />
 
-                <!-- Espaço igual à seta, para o título ficar centrado -->
                 <View
                     android:layout_width="48dp"
                     android:layout_height="48dp" />
@@ -73,14 +71,12 @@
                 android:textColor="@color/texto_suave"
                 android:textSize="15sp" />
 
-            <!-- Os três perfis na mesma linha, com larguras iguais -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="18dp"
                 android:orientation="horizontal">
 
-            <!-- Cartão: Pescador -->
             <LinearLayout
                 android:id="@+id/card_pescador"
                 android:layout_width="0dp"
@@ -117,7 +113,6 @@
                     android:textStyle="bold" />
             </LinearLayout>
 
-            <!-- Cartão: Comerciante -->
             <LinearLayout
                 android:id="@+id/card_comerciante"
                 android:layout_width="0dp"
@@ -155,7 +150,6 @@
                     android:textStyle="bold" />
             </LinearLayout>
 
-            <!-- Cartão: Cliente -->
             <LinearLayout
                 android:id="@+id/card_cliente"
                 android:layout_width="0dp"
@@ -212,7 +206,6 @@
                 android:textColor="@color/texto_suave"
                 android:textSize="15sp" />
 
-            <!-- Nome -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -249,7 +242,6 @@
                     android:textSize="15sp" />
             </LinearLayout>
 
-            <!-- Email -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -286,7 +278,6 @@
                     android:textSize="15sp" />
             </LinearLayout>
 
-            <!-- Telefone -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -325,7 +316,6 @@
                     android:textSize="15sp" />
             </LinearLayout>
 
-            <!-- Palavra-passe -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

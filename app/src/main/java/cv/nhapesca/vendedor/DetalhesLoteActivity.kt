@@ -3,7 +3,7 @@ package cv.nhapesca.vendedor
 import android.os.Bundle
 import cv.nhapesca.R
 
-/** V3 Detalhes do lote: ecrã de leitura, com a barra inferior do Vendedor (Lotes ativo). */
+/** V3 Detalhes do lote. */
 class DetalhesLoteActivity : VendedorBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

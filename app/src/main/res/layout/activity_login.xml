@@ -177,7 +177,6 @@
                 android:textColor="#3F51D6"
                 android:textSize="14sp" />
 
-            <!-- DEMONSTRAÇÃO (sem backend): escolhe com que perfil se entra. Remover quando houver API. -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

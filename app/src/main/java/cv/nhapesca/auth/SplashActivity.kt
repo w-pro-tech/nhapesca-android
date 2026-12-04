@@ -6,7 +6,7 @@ import android.widget.Button
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** inicio.png: ecrã de arranque. "Entrar" leva ao Onboarding. */
+/** Ecrã de arranque. */
 class SplashActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

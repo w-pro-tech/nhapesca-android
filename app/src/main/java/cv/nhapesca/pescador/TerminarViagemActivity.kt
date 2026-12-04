@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** P4b Terminar viagem: "Confirmar chegada" volta ao P1; "Continuar viagem" regressa ao P4. */
+/** P4b Terminar viagem. */
 class TerminarViagemActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

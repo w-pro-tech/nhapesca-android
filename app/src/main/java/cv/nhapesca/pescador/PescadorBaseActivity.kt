@@ -4,10 +4,7 @@ import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 import cv.nhapesca.base.Separador
 
-/**
- * Base dos ecrãs do Pescador que mostram a barra inferior
- * (Início, Viagens, Barcos, Rastrear, Perfil).
- */
+/** Base dos ecrãs do Pescador com barra inferior. */
 abstract class PescadorBaseActivity : BaseActivity() {
 
     private val separadores = listOf(
@@ -18,7 +15,6 @@ abstract class PescadorBaseActivity : BaseActivity() {
         Separador("Perfil", R.drawable.ic_perfil, PerfilPescadorActivity::class.java),
     )
 
-    /** Liga a barra inferior; [selecionado] é o índice do separador desta Activity. */
     protected fun configurarBarraPescador(selecionado: Int) = configurarBarra(separadores, selecionado)
 
     companion object {

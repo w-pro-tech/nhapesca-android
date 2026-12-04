@@ -3,7 +3,7 @@ package cv.nhapesca.cliente
 import android.os.Bundle
 import cv.nhapesca.R
 
-/** C9 Rastrear pescado (separador Rastrear). Ecrã só visual. */
+/** C9 Rastrear pescado. */
 class RastrearActivity : ClienteBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

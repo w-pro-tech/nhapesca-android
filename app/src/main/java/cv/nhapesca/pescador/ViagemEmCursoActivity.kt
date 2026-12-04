@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** P4 Viagem em curso: "Registar captura" abre o P5 e "Terminar viagem" o P4b. */
+/** P4 Viagem em curso. */
 class ViagemEmCursoActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

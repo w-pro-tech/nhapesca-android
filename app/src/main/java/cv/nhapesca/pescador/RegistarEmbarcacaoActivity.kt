@@ -5,7 +5,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** P3 Registar embarcação: "Guardar" volta ao P2. */
+/** P3 Registar embarcação. */
 class RegistarEmbarcacaoActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

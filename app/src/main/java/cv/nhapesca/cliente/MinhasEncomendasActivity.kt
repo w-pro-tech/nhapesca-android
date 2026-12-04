@@ -7,10 +7,7 @@ import android.view.View
 import android.widget.TextView
 import cv.nhapesca.R
 
-/**
- * C6 As minhas encomendas (separador Pedidos).
- * Tocar na encomenda "Em rota" abre o C5 e na "Concluída" o C8.
- */
+/** C6 As minhas encomendas. */
 class MinhasEncomendasActivity : ClienteBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

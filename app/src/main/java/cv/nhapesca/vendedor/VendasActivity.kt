@@ -5,7 +5,7 @@ import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
 
-/** V9 Registo de vendas (separador Vendas): tocar numa venda abre o comprovativo (V8). */
+/** V9 Registo de vendas. */
 class VendasActivity : VendedorBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

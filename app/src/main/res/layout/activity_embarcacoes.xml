@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- P2 Embarcações: cada barco é um cartão de 2 linhas (nome + estado; tipo, comprimento e lotação) -->
+<!-- P2 Embarcações -->
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -109,7 +109,6 @@
 
             </LinearLayout>
 
-            <!-- Barco 1: no mar -->
             <LinearLayout
                 android:id="@+id/card_1"
                 android:layout_width="match_parent"
@@ -154,7 +153,6 @@
 
             </LinearLayout>
 
-            <!-- Barco 2: no cais -->
             <LinearLayout
                 android:id="@+id/card_2"
                 android:layout_width="match_parent"
@@ -199,7 +197,6 @@
 
             </LinearLayout>
 
-            <!-- Barco 3: em manutenção -->
             <LinearLayout
                 android:id="@+id/card_3"
                 android:layout_width="match_parent"

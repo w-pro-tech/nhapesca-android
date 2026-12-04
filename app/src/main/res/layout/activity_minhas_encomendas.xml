@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- C6 As minhas encomendas: cada encomenda é um cartão de 2 linhas (produto + preço; quantidade, data e estado) -->
+<!-- C6 As minhas encomendas -->
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -74,7 +74,6 @@
 
             </HorizontalScrollView>
 
-            <!-- Encomenda 1: Em rota -->
             <LinearLayout
                 android:id="@+id/enc_1"
                 android:layout_width="match_parent"
@@ -148,7 +147,6 @@
 
             </LinearLayout>
 
-            <!-- Encomenda 2: Concluída -->
             <LinearLayout
                 android:id="@+id/enc_2"
                 android:layout_width="match_parent"
@@ -222,7 +220,6 @@
 
             </LinearLayout>
 
-            <!-- Encomenda 3: Cancelada (o preço aparece riscado, ver MinhasEncomendasActivity) -->
             <LinearLayout
                 android:id="@+id/enc_3"
                 android:layout_width="match_parent"

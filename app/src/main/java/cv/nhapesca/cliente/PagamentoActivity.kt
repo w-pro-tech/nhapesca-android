@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** C4 Pagamento: "Pagar" abre o C4b (pagamento não concluído). */
+/** C4 Pagamento. */
 class PagamentoActivity : BaseActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {

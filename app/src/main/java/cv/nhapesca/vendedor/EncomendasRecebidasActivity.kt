@@ -5,7 +5,7 @@ import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
 
-/** V4 Encomendas recebidas (separador Pedidos): abre o V5 (detalhes) ou o V11 (rejeitar). */
+/** V4 Encomendas recebidas. */
 class EncomendasRecebidasActivity : VendedorBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

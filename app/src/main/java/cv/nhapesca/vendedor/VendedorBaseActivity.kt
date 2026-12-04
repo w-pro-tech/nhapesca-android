@@ -4,10 +4,7 @@ import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 import cv.nhapesca.base.Separador
 
-/**
- * Base dos ecrãs do Vendedor (Comerciante) que mostram a barra inferior
- * (Lotes, Pedidos, Vendas, Rastrear, Perfil).
- */
+/** Base dos ecrãs do Comerciante com barra inferior. */
 abstract class VendedorBaseActivity : BaseActivity() {
 
     private val separadores = listOf(
@@ -18,7 +15,6 @@ abstract class VendedorBaseActivity : BaseActivity() {
         Separador("Perfil", R.drawable.ic_perfil, PerfilVendedorActivity::class.java),
     )
 
-    /** Liga a barra inferior; [selecionado] é o índice do separador desta Activity. */
     protected fun configurarBarraVendedor(selecionado: Int) = configurarBarra(separadores, selecionado)
 
     companion object {

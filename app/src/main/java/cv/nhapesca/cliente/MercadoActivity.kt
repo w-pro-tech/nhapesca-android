@@ -5,7 +5,7 @@ import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
 
-/** C1 Mercado (separador Mercado): "Ver lote" abre o C2. */
+/** C1 Mercado. */
 class MercadoActivity : ClienteBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

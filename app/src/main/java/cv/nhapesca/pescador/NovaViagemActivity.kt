@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** P3-1 Nova viagem: "Iniciar viagem" abre o P4. */
+/** P3-1 Nova viagem. */
 class NovaViagemActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

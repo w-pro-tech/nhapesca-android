@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** V7 Emitir recibo: "Emitir recibo" abre o V8. */
+/** V7 Emitir recibo. */
 class EmitirReciboActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

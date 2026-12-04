@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** C7 Pedido enviado: "Fazer pagamento" abre o C4; "Cancelar" volta às encomendas (C6). */
+/** C7 Pedido enviado. */
 class PedidoEnviadoActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

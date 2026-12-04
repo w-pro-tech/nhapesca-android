@@ -5,7 +5,7 @@ import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
 
-/** P2 Embarcações (separador Barcos): "Registar embarcação" abre o P3. */
+/** P2 Embarcações. */
 class EmbarcacoesActivity : PescadorBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

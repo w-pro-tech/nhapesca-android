@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** V8 Comprovativo: "Concluir" abre o registo de vendas (V9) e limpa os ecrãs da venda. */
+/** V8 Comprovativo. */
 class ComprovativoActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

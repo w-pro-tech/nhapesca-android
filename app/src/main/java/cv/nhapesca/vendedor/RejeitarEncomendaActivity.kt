@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** V11 Rejeitar encomenda: "Confirmar rejeição" volta à lista de encomendas (V4). */
+/** V11 Rejeitar encomenda. */
 class RejeitarEncomendaActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

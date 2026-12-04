@@ -5,7 +5,7 @@ import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
 
-/** P1 Início Pescador: "Ver viagem" abre o P4 e "Registar captura" o P5. */
+/** P1 Início Pescador. */
 class InicioPescadorActivity : PescadorBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

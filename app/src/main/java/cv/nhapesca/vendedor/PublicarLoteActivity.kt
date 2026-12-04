@@ -5,7 +5,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** V2 Publicar lote: "Publicar" volta à lista de lotes (V1). */
+/** V2 Publicar lote. */
 class PublicarLoteActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

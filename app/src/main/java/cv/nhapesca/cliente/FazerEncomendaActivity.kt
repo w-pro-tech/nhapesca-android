@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** C3 Fazer encomenda: "Enviar pedido" abre o C7. */
+/** C3 Fazer encomenda. */
 class FazerEncomendaActivity : BaseActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {

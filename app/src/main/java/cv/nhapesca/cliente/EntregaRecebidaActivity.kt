@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** C8 Entrega recebida: "Explorar o mercado" volta ao C1 e limpa os ecrãs intermédios. */
+/** C8 Entrega recebida. */
 class EntregaRecebidaActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

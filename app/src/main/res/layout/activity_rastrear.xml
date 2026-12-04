@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- C9 Rastrear pescado (partilhado pelos três perfis): leitor, código do lote e consulta recente -->
+<!-- C9 Rastrear pescado (partilhado pelos três perfis) -->
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -23,7 +23,6 @@
             android:padding="20dp"
             android:orientation="vertical">
 
-            <!-- Área de leitura do código QR -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -53,7 +52,6 @@
 
             </LinearLayout>
 
-            <!-- Código do lote e botão na mesma linha -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -117,7 +115,6 @@
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
-            <!-- Consulta recente: 2 linhas -->
             <LinearLayout
                 android:id="@+id/card_recente"
                 android:layout_width="match_parent"

@@ -9,10 +9,7 @@ import cv.nhapesca.cliente.MercadoActivity
 import cv.nhapesca.pescador.InicioPescadorActivity
 import cv.nhapesca.vendedor.LotesActivity
 
-/**
- * Login. Só navegação: cada chip "Entrar como" abre o ecrã inicial desse perfil,
- * "Entrar" abre o do Cliente e "Criar conta" abre o registo.
- */
+/** Login. */
 class LoginActivity : BaseActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -29,7 +26,6 @@ class LoginActivity : BaseActivity() {
         }
     }
 
-    /** Abre o ecrã inicial e limpa o histórico: "voltar" não regressa ao login. */
     private fun entrar(destino: Class<*>) {
         startActivity(Intent(this, destino).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
     }

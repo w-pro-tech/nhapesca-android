@@ -5,7 +5,7 @@ import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
 
-/** P6 As minhas viagens (separador Viagens): "Nova viagem" abre o P3-1. */
+/** P6 As minhas viagens. */
 class ViagensActivity : PescadorBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

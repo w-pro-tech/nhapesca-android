@@ -5,7 +5,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** P5 Registar captura: "Guardar captura" volta ao ecrã anterior. */
+/** P5 Registar captura. */
 class RegistarCapturaActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

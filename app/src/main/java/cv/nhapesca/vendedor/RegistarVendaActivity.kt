@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** V6 Registar venda: "Confirmar venda" abre o V7. */
+/** V6 Registar venda. */
 class RegistarVendaActivity : BaseActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {

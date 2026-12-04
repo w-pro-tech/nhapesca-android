@@ -382,7 +382,6 @@
                 android:textSize="15sp"
                 android:textStyle="bold" />
 
-            <!-- Só o ecrã: a caixa mostra onde ficará a foto do pescado -->
             <LinearLayout
                 android:id="@+id/caixa_foto_pescado"
                 android:layout_width="match_parent"

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- P6 As minhas viagens: cada viagem é um cartão de 2 linhas (embarcação + peso; data, zona e estado) -->
+<!-- P6 As minhas viagens -->
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -129,7 +129,6 @@
 
             </HorizontalScrollView>
 
-            <!-- Resumo numa linha -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -138,7 +137,6 @@
                 android:textColor="@color/texto_suave"
                 android:textSize="14sp" />
 
-            <!-- Viagem 1: em curso -->
             <LinearLayout
                 android:id="@+id/card_viagem_1"
                 android:layout_width="match_parent"
@@ -200,7 +198,6 @@
 
             </LinearLayout>
 
-            <!-- Viagem 2: concluída -->
             <LinearLayout
                 android:id="@+id/card_viagem_2"
                 android:layout_width="match_parent"

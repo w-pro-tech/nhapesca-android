@@ -3,10 +3,7 @@ package cv.nhapesca.pescador
 import android.os.Bundle
 import cv.nhapesca.R
 
-/**
- * Separador Rastrear da barra do Pescador. Não há maquete própria: reutiliza o layout do C9
- * (activity_rastrear), só com a barra do Pescador.
- */
+/** Rastrear do Pescador (usa o layout do C9). */
 class RastrearPescadorActivity : PescadorBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

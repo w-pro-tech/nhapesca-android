@@ -5,7 +5,7 @@ import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
 
-/** V1 Lotes (separador Lotes): tocar num lote abre o V3; "+" abre o V2. */
+/** V1 Lotes. */
 class LotesActivity : VendedorBaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

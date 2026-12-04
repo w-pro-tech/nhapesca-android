@@ -6,7 +6,7 @@ import android.view.View
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 
-/** V5 Detalhes da encomenda: "Registar venda" abre o V6 e "Rejeitar encomenda" o V11. */
+/** V5 Detalhes da encomenda. */
 class DetalhesEncomendaActivity : BaseActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
