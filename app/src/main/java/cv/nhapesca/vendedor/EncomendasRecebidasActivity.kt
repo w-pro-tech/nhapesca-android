@@ -1,5 +1,6 @@
 package cv.nhapesca.vendedor
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.TextView
@@ -17,10 +18,10 @@ class EncomendasRecebidasActivity : VendedorBaseActivity() {
         configurarBarraVendedor(PEDIDOS)
 
         listOf(R.id.card_enc_1, R.id.card_enc_2, R.id.btn_aceitar_1, R.id.btn_aceitar_2).forEach { id ->
-            findViewById<View>(id).setOnClickListener { abrir(DetalhesEncomendaActivity::class.java) }
+            findViewById<View>(id).setOnClickListener { startActivity(Intent(this, DetalhesEncomendaActivity::class.java)) }
         }
         listOf(R.id.btn_rejeitar_1, R.id.btn_rejeitar_2).forEach { id ->
-            findViewById<View>(id).setOnClickListener { abrir(RejeitarEncomendaActivity::class.java) }
+            findViewById<View>(id).setOnClickListener { startActivity(Intent(this, RejeitarEncomendaActivity::class.java)) }
         }
 
         // Lógica (equipa): lista de encomendas, filtro por estado pelos chips e aviso txt_vazio.

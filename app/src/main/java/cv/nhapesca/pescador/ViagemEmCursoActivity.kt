@@ -1,5 +1,6 @@
 package cv.nhapesca.pescador
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
@@ -13,10 +14,10 @@ class ViagemEmCursoActivity : BaseActivity() {
         configurarCabecalhoVoltar("Viagem em curso")
 
         findViewById<View>(R.id.btn_registar_captura).setOnClickListener {
-            abrir(RegistarCapturaActivity::class.java)
+            startActivity(Intent(this, RegistarCapturaActivity::class.java))
         }
         findViewById<View>(R.id.btn_terminar_viagem).setOnClickListener {
-            abrir(TerminarViagemActivity::class.java)
+            startActivity(Intent(this, TerminarViagemActivity::class.java))
         }
     }
 }

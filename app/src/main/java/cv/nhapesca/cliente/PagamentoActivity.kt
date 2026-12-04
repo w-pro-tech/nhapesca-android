@@ -1,5 +1,6 @@
 package cv.nhapesca.cliente
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
@@ -36,9 +37,9 @@ class PagamentoActivity : BaseActivity() {
 
         findViewById<View>(R.id.btn_pagar).setOnClickListener {
             if (escolhido == R.id.pag_cartao) {
-                abrir(PagamentoRecusadoActivity::class.java)
+                startActivity(Intent(this, PagamentoRecusadoActivity::class.java))
             } else {
-                abrir(MinhasEncomendasActivity::class.java)
+                startActivity(Intent(this, MinhasEncomendasActivity::class.java))
                 finish()
             }
         }

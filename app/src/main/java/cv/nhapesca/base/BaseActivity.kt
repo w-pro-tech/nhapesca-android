@@ -111,11 +111,6 @@ abstract class BaseActivity : AppCompatActivity() {
         }
     }
 
-    /** Abre outra Activity (atalho para o Intent explícito dado nas aulas). */
-    protected fun abrir(destino: Class<*>, dados: Intent.() -> Unit = {}) {
-        startActivity(Intent(this, destino).apply(dados))
-    }
-
     /** Converte dp em píxeis. */
     protected fun dp(valor: Int): Int = (valor * resources.displayMetrics.density).toInt()
 }

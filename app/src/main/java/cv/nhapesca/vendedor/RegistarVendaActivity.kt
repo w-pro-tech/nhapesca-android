@@ -1,5 +1,6 @@
 package cv.nhapesca.vendedor
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.view.ViewGroup
@@ -29,7 +30,7 @@ class RegistarVendaActivity : BaseActivity() {
         )
         formas.forEach { (id, f) -> f.card.setOnClickListener { escolhida = id; marcar(formas) } }
 
-        findViewById<View>(R.id.btn_confirmar_venda).setOnClickListener { abrir(EmitirReciboActivity::class.java) }
+        findViewById<View>(R.id.btn_confirmar_venda).setOnClickListener { startActivity(Intent(this, EmitirReciboActivity::class.java)) }
     }
 
     private fun find(id: Int): View = findViewById(id)

@@ -1,5 +1,6 @@
 package cv.nhapesca.cliente
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
@@ -21,7 +22,7 @@ class PagamentoRecusadoActivity : ClienteBaseActivity() {
     }
 
     private fun irParaEncomendas() {
-        abrir(MinhasEncomendasActivity::class.java)
+        startActivity(Intent(this, MinhasEncomendasActivity::class.java))
         finish()
     }
 }

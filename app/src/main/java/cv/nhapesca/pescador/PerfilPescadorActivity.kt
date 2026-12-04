@@ -19,9 +19,9 @@ class PerfilPescadorActivity : PescadorBaseActivity() {
             Toast.makeText(this, "Edição de perfil: em breve", Toast.LENGTH_SHORT).show()
         }
         findViewById<View>(R.id.btn_sair).setOnClickListener {
-            abrir(LoginActivity::class.java) {
+            startActivity(Intent(this, LoginActivity::class.java).apply {
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
-            }
+            })
         }
     }
 }

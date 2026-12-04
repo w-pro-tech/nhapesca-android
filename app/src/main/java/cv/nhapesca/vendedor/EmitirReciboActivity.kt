@@ -1,5 +1,6 @@
 package cv.nhapesca.vendedor
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.Toast
@@ -20,6 +21,6 @@ class EmitirReciboActivity : BaseActivity() {
             Toast.makeText(this, "Adicionar espécie: em breve", Toast.LENGTH_SHORT).show()
         }
 
-        findViewById<View>(R.id.btn_emitir_recibo).setOnClickListener { abrir(ComprovativoActivity::class.java) }
+        findViewById<View>(R.id.btn_emitir_recibo).setOnClickListener { startActivity(Intent(this, ComprovativoActivity::class.java)) }
     }
 }

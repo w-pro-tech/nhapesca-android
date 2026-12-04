@@ -1,5 +1,6 @@
 package cv.nhapesca.auth
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import cv.nhapesca.R
@@ -12,7 +13,7 @@ class SplashActivity : BaseActivity() {
         setContentView(R.layout.activity_splash)
 
         findViewById<Button>(R.id.btn_entrar).setOnClickListener {
-            abrir(OnboardingActivity::class.java)
+            startActivity(Intent(this, OnboardingActivity::class.java))
             finish() // o "voltar" no Onboarding sai da app em vez de regressar ao splash
         }
     }

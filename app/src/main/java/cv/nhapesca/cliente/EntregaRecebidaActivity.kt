@@ -14,7 +14,7 @@ class EntregaRecebidaActivity : BaseActivity() {
         configurarCabecalhoVoltar("Entrega recebida")
 
         findViewById<View>(R.id.btn_explorar).setOnClickListener {
-            abrir(MercadoActivity::class.java) { addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP) }
+            startActivity(Intent(this, MercadoActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP))
         }
     }
 }

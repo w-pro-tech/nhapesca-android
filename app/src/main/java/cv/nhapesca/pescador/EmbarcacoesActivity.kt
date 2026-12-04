@@ -1,5 +1,6 @@
 package cv.nhapesca.pescador
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.TextView
@@ -30,7 +31,7 @@ class EmbarcacoesActivity : PescadorBaseActivity() {
         }
 
         findViewById<View>(R.id.btn_registar_embarcacao).setOnClickListener {
-            abrir(RegistarEmbarcacaoActivity::class.java)
+            startActivity(Intent(this, RegistarEmbarcacaoActivity::class.java))
         }
     }
 }

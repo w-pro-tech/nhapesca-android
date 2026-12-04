@@ -26,7 +26,7 @@ class AcompanharEntregaActivity : BaseActivity() {
             iniciar(Intent(Intent.ACTION_VIEW, Uri.parse("https://wa.me/2389924810")))
         }
         findViewById<View>(R.id.btn_confirmar_rececao).setOnClickListener {
-            abrir(EntregaRecebidaActivity::class.java)
+            startActivity(Intent(this, EntregaRecebidaActivity::class.java))
         }
     }
 

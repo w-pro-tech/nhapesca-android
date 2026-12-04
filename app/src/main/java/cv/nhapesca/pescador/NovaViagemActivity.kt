@@ -1,5 +1,6 @@
 package cv.nhapesca.pescador
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
@@ -15,7 +16,7 @@ class NovaViagemActivity : BaseActivity() {
         // Lógica (equipa): hora de partida (txt_partida) e tripulação com − / + (btn_menos, btn_mais).
 
         findViewById<View>(R.id.btn_iniciar_viagem).setOnClickListener {
-            abrir(ViagemEmCursoActivity::class.java)
+            startActivity(Intent(this, ViagemEmCursoActivity::class.java))
             finish()
         }
     }

@@ -1,5 +1,6 @@
 package cv.nhapesca.vendedor
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
@@ -12,7 +13,7 @@ class DetalhesEncomendaActivity : BaseActivity() {
         setContentView(R.layout.activity_detalhes_encomenda)
         configurarCabecalhoVoltar("Detalhes da encomenda")
 
-        findViewById<View>(R.id.btn_registar_venda).setOnClickListener { abrir(RegistarVendaActivity::class.java) }
-        findViewById<View>(R.id.btn_rejeitar).setOnClickListener { abrir(RejeitarEncomendaActivity::class.java) }
+        findViewById<View>(R.id.btn_registar_venda).setOnClickListener { startActivity(Intent(this, RegistarVendaActivity::class.java)) }
+        findViewById<View>(R.id.btn_rejeitar).setOnClickListener { startActivity(Intent(this, RejeitarEncomendaActivity::class.java)) }
     }
 }

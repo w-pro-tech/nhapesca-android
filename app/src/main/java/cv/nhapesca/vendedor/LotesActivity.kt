@@ -1,5 +1,6 @@
 package cv.nhapesca.vendedor
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.TextView
@@ -14,7 +15,7 @@ class LotesActivity : VendedorBaseActivity() {
         configurarBarraVendedor(LOTES)
 
         listOf(R.id.card_lote_1, R.id.card_lote_2, R.id.card_lote_3).forEach { id ->
-            findViewById<View>(id).setOnClickListener { abrir(DetalhesLoteActivity::class.java) }
+            findViewById<View>(id).setOnClickListener { startActivity(Intent(this, DetalhesLoteActivity::class.java)) }
         }
 
         // Lógica (equipa): lista de lotes, pesquisa (campo_pesquisa) e filtro pelos chips.
@@ -25,6 +26,6 @@ class LotesActivity : VendedorBaseActivity() {
         )
         chips.forEach { chip -> chip.setOnClickListener { selecionarChip(chips, chip) } }
 
-        findViewById<View>(R.id.btn_adicionar_lote).setOnClickListener { abrir(PublicarLoteActivity::class.java) }
+        findViewById<View>(R.id.btn_adicionar_lote).setOnClickListener { startActivity(Intent(this, PublicarLoteActivity::class.java)) }
     }
 }

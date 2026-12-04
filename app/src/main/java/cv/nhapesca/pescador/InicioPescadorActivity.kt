@@ -1,5 +1,6 @@
 package cv.nhapesca.pescador
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
@@ -12,7 +13,7 @@ class InicioPescadorActivity : PescadorBaseActivity() {
         configurarCabecalho("NhaPesca", "Inicio Pescador")
         configurarBarraPescador(INICIO)
 
-        findViewById<View>(R.id.btn_ver_viagem).setOnClickListener { abrir(ViagemEmCursoActivity::class.java) }
-        findViewById<View>(R.id.btn_registar_captura).setOnClickListener { abrir(RegistarCapturaActivity::class.java) }
+        findViewById<View>(R.id.btn_ver_viagem).setOnClickListener { startActivity(Intent(this, ViagemEmCursoActivity::class.java)) }
+        findViewById<View>(R.id.btn_registar_captura).setOnClickListener { startActivity(Intent(this, RegistarCapturaActivity::class.java)) }
     }
 }

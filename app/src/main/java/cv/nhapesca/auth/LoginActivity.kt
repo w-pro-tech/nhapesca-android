@@ -51,15 +51,15 @@ class LoginActivity : BaseActivity() {
 
         // TODO (equipa): autenticar com Firebase e obter o perfil da conta, em vez dos chips de demonstração.
         findViewById<View>(R.id.btn_entrar).setOnClickListener {
-            abrir(perfil.home) {
+            startActivity(Intent(this, perfil.home).apply {
                 putExtra(Perfil.EXTRA, perfil.name)
                 // Limpa o histórico: "voltar" no ecrã inicial não regressa ao login.
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
-            }
+            })
         }
 
         findViewById<View>(R.id.btn_criar_conta).setOnClickListener {
-            abrir(CriarContaActivity::class.java)
+            startActivity(Intent(this, CriarContaActivity::class.java))
         }
     }
 

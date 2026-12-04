@@ -14,9 +14,9 @@ class ComprovativoActivity : BaseActivity() {
         configurarCabecalhoVoltar("Comprovativo")
 
         findViewById<View>(R.id.btn_concluir).setOnClickListener {
-            abrir(VendasActivity::class.java) {
+            startActivity(Intent(this, VendasActivity::class.java).apply {
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
-            }
+            })
         }
     }
 }

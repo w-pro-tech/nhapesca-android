@@ -42,10 +42,10 @@ class CriarContaActivity : BaseActivity() {
             if (perfil == null) {
                 Toast.makeText(this, "Selecione o seu perfil", Toast.LENGTH_SHORT).show()
             } else {
-                abrir(perfil.home) {
+                startActivity(Intent(this, perfil.home).apply {
                     putExtra(Perfil.EXTRA, perfil.name)
                     addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
-                }
+                })
             }
         }
     }

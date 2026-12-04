@@ -1,5 +1,6 @@
 package cv.nhapesca.cliente
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
@@ -13,10 +14,10 @@ class PedidoEnviadoActivity : BaseActivity() {
         configurarCabecalhoVoltar("Pedido enviado")
 
         findViewById<View>(R.id.btn_fazer_pagamento).setOnClickListener {
-            abrir(PagamentoActivity::class.java)
+            startActivity(Intent(this, PagamentoActivity::class.java))
         }
         findViewById<View>(R.id.btn_cancelar).setOnClickListener {
-            abrir(MinhasEncomendasActivity::class.java)
+            startActivity(Intent(this, MinhasEncomendasActivity::class.java))
             finish()
         }
     }

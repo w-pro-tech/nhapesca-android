@@ -17,7 +17,7 @@ class RejeitarEncomendaActivity : BaseActivity() {
         findViewById<View>(R.id.btn_confirmar_rejeicao).setOnClickListener {
             Toast.makeText(this, "Encomenda rejeitada", Toast.LENGTH_SHORT).show()
             // CLEAR_TOP fecha o V5 (se estiver na pilha) e deixa o V4 por cima.
-            abrir(EncomendasRecebidasActivity::class.java) { addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP) }
+            startActivity(Intent(this, EncomendasRecebidasActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP))
         }
     }
 }

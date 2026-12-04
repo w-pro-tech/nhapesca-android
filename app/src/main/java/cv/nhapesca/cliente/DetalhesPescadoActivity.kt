@@ -1,5 +1,6 @@
 package cv.nhapesca.cliente
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import cv.nhapesca.R
@@ -15,7 +16,7 @@ class DetalhesPescadoActivity : BaseActivity() {
         // Lógica (equipa): dados do lote e botões − / + da quantidade (btn_menos, btn_mais).
 
         findViewById<View>(R.id.btn_encomendar).setOnClickListener {
-            abrir(FazerEncomendaActivity::class.java)
+            startActivity(Intent(this, FazerEncomendaActivity::class.java))
         }
     }
 }

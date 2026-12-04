@@ -1,5 +1,6 @@
 package cv.nhapesca.cliente
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.TextView
@@ -23,7 +24,7 @@ class FazerEncomendaActivity : BaseActivity() {
         opcoes.forEach { opcao -> opcao.setOnClickListener { selecionarChip(opcoes, opcao) } }
 
         findViewById<View>(R.id.btn_enviar_pedido).setOnClickListener {
-            abrir(PedidoEnviadoActivity::class.java)
+            startActivity(Intent(this, PedidoEnviadoActivity::class.java))
         }
     }
 }

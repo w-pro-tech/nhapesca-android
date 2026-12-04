@@ -20,9 +20,9 @@ class PerfilVendedorActivity : VendedorBaseActivity() {
         findViewById<View>(R.id.opcao_notificacoes).setOnClickListener { emBreve("Notificações") }
 
         findViewById<View>(R.id.btn_sair).setOnClickListener {
-            abrir(LoginActivity::class.java) {
+            startActivity(Intent(this, LoginActivity::class.java).apply {
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
-            }
+            })
         }
     }
 

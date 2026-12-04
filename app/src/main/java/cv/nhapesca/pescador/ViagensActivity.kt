@@ -1,5 +1,6 @@
 package cv.nhapesca.pescador
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.TextView
@@ -28,7 +29,7 @@ class ViagensActivity : PescadorBaseActivity() {
         )
         chips.forEach { chip -> chip.setOnClickListener { selecionarChip(chips, chip) } }
 
-        findViewById<View>(R.id.btn_nova_viagem).setOnClickListener { abrir(NovaViagemActivity::class.java) }
+        findViewById<View>(R.id.btn_nova_viagem).setOnClickListener { startActivity(Intent(this, NovaViagemActivity::class.java)) }
     }
 
     private fun ligarExpansor(idCabecalho: Int, idLista: Int) {

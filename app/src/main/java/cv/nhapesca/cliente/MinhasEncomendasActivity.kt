@@ -1,6 +1,7 @@
 package cv.nhapesca.cliente
 
 import android.graphics.Paint
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.TextView
@@ -22,8 +23,8 @@ class MinhasEncomendasActivity : ClienteBaseActivity() {
             paintFlags = paintFlags or Paint.STRIKE_THRU_TEXT_FLAG
         }
 
-        findViewById<View>(R.id.enc_1).setOnClickListener { abrir(AcompanharEntregaActivity::class.java) }
-        findViewById<View>(R.id.enc_2).setOnClickListener { abrir(EntregaRecebidaActivity::class.java) }
+        findViewById<View>(R.id.enc_1).setOnClickListener { startActivity(Intent(this, AcompanharEntregaActivity::class.java)) }
+        findViewById<View>(R.id.enc_2).setOnClickListener { startActivity(Intent(this, EntregaRecebidaActivity::class.java)) }
 
         // Lógica (equipa): lista de encomendas e filtro por estado pelos chips.
         val chips = listOf(

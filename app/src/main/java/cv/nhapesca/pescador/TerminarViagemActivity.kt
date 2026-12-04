@@ -19,7 +19,7 @@ class TerminarViagemActivity : BaseActivity() {
         findViewById<View>(R.id.btn_confirmar_chegada).setOnClickListener {
             Toast.makeText(this, "Viagem terminada", Toast.LENGTH_SHORT).show()
             // CLEAR_TOP apaga o P4 e os ecrãs acima do P1 na pilha.
-            abrir(InicioPescadorActivity::class.java) { addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP) }
+            startActivity(Intent(this, InicioPescadorActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP))
         }
         findViewById<View>(R.id.btn_continuar).setOnClickListener { finish() }
     }
