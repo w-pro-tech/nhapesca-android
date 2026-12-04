@@ -48,16 +48,6 @@
                     android:textSize="28sp"
                     android:textStyle="bold" />
 
-                <ImageView
-                    android:layout_width="match_parent"
-                    android:layout_height="132dp"
-                    android:layout_marginTop="12dp"
-                    android:background="@drawable/bg_foto"
-                    android:src="@drawable/foto_barco_estrela"
-                    android:contentDescription="Barco Estrela do Mar"
-                    android:scaleType="centerCrop"
-                    android:clipToOutline="true" />
-
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
