@@ -377,6 +377,43 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="18dp"
+                android:text="Foto do pescado"
+                android:textColor="@color/texto_suave"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- Só o ecrã: a caixa mostra onde ficará a foto do pescado -->
+            <LinearLayout
+                android:id="@+id/caixa_foto_pescado"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_caixa_info"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@drawable/ic_camera"
+                    android:importantForAccessibility="no"
+                    app:tint="@color/azul" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Tirar foto do pescado"
+                    android:textColor="@color/azul"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
                 android:text="Data e hora"
                 android:textColor="@color/texto_suave"
                 android:textSize="15sp"

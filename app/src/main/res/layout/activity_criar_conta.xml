@@ -73,16 +73,24 @@
                 android:textColor="@color/texto_suave"
                 android:textSize="15sp" />
 
-            <!-- Cartão: Pescador -->
+            <!-- Os três perfis na mesma linha, com larguras iguais -->
             <LinearLayout
-                android:id="@+id/card_pescador"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="18dp"
+                android:orientation="horizontal">
+
+            <!-- Cartão: Pescador -->
+            <LinearLayout
+                android:id="@+id/card_pescador"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
                 android:background="@drawable/bg_perfil_card"
-                android:gravity="center_vertical"
-                android:orientation="horizontal"
-                android:padding="14dp">
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="18dp">
 
                 <LinearLayout
                     android:id="@+id/icone_pescador"
@@ -99,46 +107,28 @@
                         app:tint="@color/white" />
                 </LinearLayout>
 
-                <LinearLayout
-                    android:layout_width="0dp"
+                <TextView
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="14dp"
-                    android:layout_weight="1"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Pescador"
-                        android:textColor="@color/texto"
-                        android:textSize="18sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Registo de capturas, viagens marítimas e venda direta na lota oficial."
-                        android:textColor="@color/texto_suave"
-                        android:textSize="14sp" />
-                </LinearLayout>
-
-                <View
-                    android:id="@+id/radio_pescador"
-                    android:layout_width="20dp"
-                    android:layout_height="20dp"
-                    android:background="@drawable/bg_radio" />
+                    android:layout_marginTop="10dp"
+                    android:text="Pescador"
+                    android:textColor="@color/texto"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
             </LinearLayout>
 
             <!-- Cartão: Comerciante -->
             <LinearLayout
                 android:id="@+id/card_comerciante"
-                android:layout_width="match_parent"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
                 android:background="@drawable/bg_perfil_card"
-                android:gravity="center_vertical"
-                android:orientation="horizontal"
-                android:padding="14dp">
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="18dp">
 
                 <LinearLayout
                     android:id="@+id/icone_comerciante"
@@ -155,46 +145,28 @@
                         app:tint="@color/white" />
                 </LinearLayout>
 
-                <LinearLayout
-                    android:layout_width="0dp"
+                <TextView
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="14dp"
-                    android:layout_weight="1"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Comerciante"
-                        android:textColor="@color/texto"
-                        android:textSize="18sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Compra por grosso, gestão integrada de lotes e encomendas de peixe."
-                        android:textColor="@color/texto_suave"
-                        android:textSize="14sp" />
-                </LinearLayout>
-
-                <View
-                    android:id="@+id/radio_comerciante"
-                    android:layout_width="20dp"
-                    android:layout_height="20dp"
-                    android:background="@drawable/bg_radio" />
+                    android:layout_marginTop="10dp"
+                    android:text="Comerciante"
+                    android:textColor="@color/texto"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
             </LinearLayout>
 
-            <!-- Cartão: Consumidor / Cliente -->
+            <!-- Cartão: Cliente -->
             <LinearLayout
                 android:id="@+id/card_cliente"
-                android:layout_width="match_parent"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
                 android:background="@drawable/bg_perfil_card"
-                android:gravity="center_vertical"
-                android:orientation="horizontal"
-                android:padding="14dp">
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="18dp">
 
                 <LinearLayout
                     android:id="@+id/icone_cliente"
@@ -211,34 +183,16 @@
                         app:tint="@color/white" />
                 </LinearLayout>
 
-                <LinearLayout
-                    android:layout_width="0dp"
+                <TextView
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="14dp"
-                    android:layout_weight="1"
-                    android:orientation="vertical">
+                    android:layout_marginTop="10dp"
+                    android:text="Cliente"
+                    android:textColor="@color/texto"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Consumidor / Cliente"
-                        android:textColor="@color/texto"
-                        android:textSize="18sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Consulta de frescura, rastreabilidade marítima e peixe local do dia."
-                        android:textColor="@color/texto_suave"
-                        android:textSize="14sp" />
-                </LinearLayout>
-
-                <View
-                    android:id="@+id/radio_cliente"
-                    android:layout_width="20dp"
-                    android:layout_height="20dp"
-                    android:background="@drawable/bg_radio" />
             </LinearLayout>
 
             <TextView
