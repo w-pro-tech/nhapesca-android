@@ -13,8 +13,8 @@ class LotesActivity : VendedorBaseActivity() {
         configurarCabecalho("NhaPesca", "Inicio", "Comerciante")
         configurarBarraVendedor(LOTES)
 
-        listOf(R.id.card_lote_1, R.id.card_lote_2).forEach { id ->
-            findViewById<View>(id).setOnClickListener { startActivity(Intent(this, DetalhesLoteActivity::class.java)) }
+        listOf(R.id.card_lote_1, R.id.card_lote_2).forEach { idCartao ->
+            findViewById<View>(idCartao).setOnClickListener { startActivity(Intent(this, DetalhesLoteActivity::class.java)) }
         }
         findViewById<View>(R.id.btn_adicionar_lote).setOnClickListener { startActivity(Intent(this, PublicarLoteActivity::class.java)) }
     }

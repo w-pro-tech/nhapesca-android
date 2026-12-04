@@ -13,8 +13,8 @@ class VendasActivity : VendedorBaseActivity() {
         configurarCabecalho("Vendas", "NhaPesca - Comerciante")
         configurarBarraVendedor(VENDAS)
 
-        listOf(R.id.card_venda_1, R.id.card_venda_2, R.id.card_venda_3, R.id.card_venda_4).forEach { id ->
-            findViewById<View>(id).setOnClickListener { startActivity(Intent(this, ComprovativoActivity::class.java)) }
+        listOf(R.id.card_venda_1, R.id.card_venda_2, R.id.card_venda_3, R.id.card_venda_4).forEach { idCartao ->
+            findViewById<View>(idCartao).setOnClickListener { startActivity(Intent(this, ComprovativoActivity::class.java)) }
         }
     }
 }

@@ -24,7 +24,7 @@ class EscolherPerfilActivity : BaseActivity() {
         setContentView(R.layout.activity_escolher_perfil)
 
         findViewById<View>(R.id.btn_voltar).setOnClickListener { finish() }
-        opcoes.forEach { o -> findViewById<View>(o.card).setOnClickListener { escolher(o.perfil) } }
+        opcoes.forEach { opcao -> findViewById<View>(opcao.card).setOnClickListener { escolher(opcao.perfil) } }
 
         findViewById<View>(R.id.btn_avancar).setOnClickListener {
             startActivity(Intent(this, CriarContaActivity::class.java).putExtra(EXTRA_PERFIL, escolhido))
@@ -34,11 +34,11 @@ class EscolherPerfilActivity : BaseActivity() {
     /** Marca o cartão escolhido (contorno azul, bolinha cheia) e ativa o botão Avançar. */
     private fun escolher(perfil: String) {
         escolhido = perfil
-        opcoes.forEach { o ->
-            val ativo = o.perfil == perfil
-            findViewById<View>(o.card).setBackgroundResource(if (ativo) R.drawable.bg_perfil_card_ativo else R.drawable.bg_perfil_card)
-            findViewById<View>(o.icone).setBackgroundResource(if (ativo) R.drawable.bg_perfil_icone_ativo else R.drawable.bg_perfil_icone)
-            findViewById<View>(o.radio).setBackgroundResource(if (ativo) R.drawable.bg_radio_ativo else R.drawable.bg_radio)
+        opcoes.forEach { opcao ->
+            val ativo = opcao.perfil == perfil
+            findViewById<View>(opcao.card).setBackgroundResource(if (ativo) R.drawable.bg_perfil_card_ativo else R.drawable.bg_perfil_card)
+            findViewById<View>(opcao.icone).setBackgroundResource(if (ativo) R.drawable.bg_perfil_icone_ativo else R.drawable.bg_perfil_icone)
+            findViewById<View>(opcao.radio).setBackgroundResource(if (ativo) R.drawable.bg_radio_ativo else R.drawable.bg_radio)
         }
         findViewById<View>(R.id.btn_avancar).apply { isEnabled = true; alpha = 1f }
     }

@@ -64,23 +64,23 @@ abstract class BaseActivity : AppCompatActivity() {
     }
 
     protected fun configurarBarra(separadores: List<Separador>, selecionado: Int) {
-        val ids = listOf(R.id.tab_1, R.id.tab_2, R.id.tab_3, R.id.tab_4, R.id.tab_5)
-        ids.forEachIndexed { i, id ->
-            val item = findViewById<View>(id)
-            if (i >= separadores.size) {
+        val idsSeparadores = listOf(R.id.tab_1, R.id.tab_2, R.id.tab_3, R.id.tab_4, R.id.tab_5)
+        idsSeparadores.forEachIndexed { posicao, idSeparador ->
+            val item = findViewById<View>(idSeparador)
+            if (posicao >= separadores.size) {
                 item.visibility = View.GONE
                 return@forEachIndexed
             }
-            val s = separadores[i]
-            val ativo = i == selecionado
+            val separador = separadores[posicao]
+            val ativo = posicao == selecionado
             val cor = ContextCompat.getColor(this, if (ativo) R.color.azul else R.color.texto_suave)
 
             item.findViewById<ImageView>(R.id.tab_icone).apply {
-                setImageResource(s.icone)
+                setImageResource(separador.icone)
                 setColorFilter(cor)
             }
             item.findViewById<TextView>(R.id.tab_rotulo).apply {
-                text = s.rotulo
+                text = separador.rotulo
                 setTextColor(cor)
             }
             item.findViewById<View>(R.id.tab_pilula)
@@ -88,7 +88,7 @@ abstract class BaseActivity : AppCompatActivity() {
 
             item.setOnClickListener {
                 if (!ativo) {
-                    startActivity(Intent(this, s.destino).addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP))
+                    startActivity(Intent(this, separador.destino).addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP))
                     overridePendingTransition(0, 0)
                 }
             }

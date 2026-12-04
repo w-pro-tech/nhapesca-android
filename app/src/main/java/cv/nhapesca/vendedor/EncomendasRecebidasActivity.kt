@@ -13,11 +13,11 @@ class EncomendasRecebidasActivity : VendedorBaseActivity() {
         configurarCabecalho("Encomendas", "NhaPesca - Comerciante")
         configurarBarraVendedor(PEDIDOS)
 
-        listOf(R.id.card_enc_1, R.id.card_enc_2, R.id.btn_aceitar_1, R.id.btn_aceitar_2).forEach { id ->
-            findViewById<View>(id).setOnClickListener { startActivity(Intent(this, DetalhesEncomendaActivity::class.java)) }
+        listOf(R.id.card_enc_1, R.id.card_enc_2, R.id.btn_aceitar_1, R.id.btn_aceitar_2).forEach { idDestino ->
+            findViewById<View>(idDestino).setOnClickListener { startActivity(Intent(this, DetalhesEncomendaActivity::class.java)) }
         }
-        listOf(R.id.btn_rejeitar_1, R.id.btn_rejeitar_2).forEach { id ->
-            findViewById<View>(id).setOnClickListener { startActivity(Intent(this, RejeitarEncomendaActivity::class.java)) }
+        listOf(R.id.btn_rejeitar_1, R.id.btn_rejeitar_2).forEach { idDestino ->
+            findViewById<View>(idDestino).setOnClickListener { startActivity(Intent(this, RejeitarEncomendaActivity::class.java)) }
         }
     }
 }

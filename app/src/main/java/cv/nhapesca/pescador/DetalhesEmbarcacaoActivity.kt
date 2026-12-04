@@ -32,17 +32,17 @@ class DetalhesEmbarcacaoActivity : BaseActivity() {
         setContentView(R.layout.activity_detalhes_embarcacao)
         configurarCabecalhoVoltar("Detalhes da embarcação")
 
-        val b = barcos[intent.getIntExtra(EXTRA_INDICE, 0).coerceIn(0, barcos.lastIndex)]
-        findViewById<ImageView>(R.id.img_barco).setImageResource(b.foto)
-        findViewById<TextView>(R.id.txt_estado).apply { text = b.estado; setBackgroundResource(b.fundoEstado) }
-        findViewById<TextView>(R.id.txt_tipo).text = b.tipo
-        findViewById<TextView>(R.id.txt_nome).text = b.nome
-        findViewById<TextView>(R.id.txt_matricula).text = b.matricula
-        findViewById<TextView>(R.id.txt_comprimento).text = b.comprimento
-        findViewById<TextView>(R.id.txt_lotacao).text = b.lotacao
-        findViewById<TextView>(R.id.txt_capacidade).text = b.capacidade
-        findViewById<TextView>(R.id.txt_porto).text = b.porto
-        findViewById<TextView>(R.id.txt_gps).text = b.gps
+        val barco = barcos[intent.getIntExtra(EXTRA_INDICE, 0).coerceIn(0, barcos.lastIndex)]
+        findViewById<ImageView>(R.id.img_barco).setImageResource(barco.foto)
+        findViewById<TextView>(R.id.txt_estado).apply { text = barco.estado; setBackgroundResource(barco.fundoEstado) }
+        findViewById<TextView>(R.id.txt_tipo).text = barco.tipo
+        findViewById<TextView>(R.id.txt_nome).text = barco.nome
+        findViewById<TextView>(R.id.txt_matricula).text = barco.matricula
+        findViewById<TextView>(R.id.txt_comprimento).text = barco.comprimento
+        findViewById<TextView>(R.id.txt_lotacao).text = barco.lotacao
+        findViewById<TextView>(R.id.txt_capacidade).text = barco.capacidade
+        findViewById<TextView>(R.id.txt_porto).text = barco.porto
+        findViewById<TextView>(R.id.txt_gps).text = barco.gps
 
         findViewById<android.view.View>(R.id.btn_nova_viagem).setOnClickListener {
             startActivity(Intent(this, NovaViagemActivity::class.java))

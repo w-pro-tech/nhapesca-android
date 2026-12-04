@@ -46,28 +46,28 @@ class DetalhesViagemActivity : BaseActivity() {
         setContentView(R.layout.activity_detalhes_viagem)
         configurarCabecalhoVoltar("Detalhes da viagem")
 
-        val v = viagens[intent.getIntExtra(EXTRA_INDICE, 0).coerceIn(0, viagens.lastIndex)]
-        findViewById<TextView>(R.id.txt_codigo).text = v.codigo
+        val viagem = viagens[intent.getIntExtra(EXTRA_INDICE, 0).coerceIn(0, viagens.lastIndex)]
+        findViewById<TextView>(R.id.txt_codigo).text = viagem.codigo
         findViewById<TextView>(R.id.txt_estado).apply {
-            text = v.estado
-            setBackgroundResource(v.fundoEstado)
-            setTextColor(v.corEstado)
+            text = viagem.estado
+            setBackgroundResource(viagem.fundoEstado)
+            setTextColor(viagem.corEstado)
         }
-        findViewById<TextView>(R.id.txt_data).text = v.data
-        findViewById<TextView>(R.id.txt_barco).text = v.barco
-        findViewById<TextView>(R.id.txt_matricula).text = v.matricula
-        findViewById<TextView>(R.id.txt_duracao).text = v.duracao
-        findViewById<TextView>(R.id.txt_total).text = "${v.capturas.sumOf { it.kg }} kg"
-        findViewById<TextView>(R.id.txt_zona).text = v.zona
-        findViewById<TextView>(R.id.txt_titulo_capturas).text = "Capturas (${v.capturas.size})"
+        findViewById<TextView>(R.id.txt_data).text = viagem.data
+        findViewById<TextView>(R.id.txt_barco).text = viagem.barco
+        findViewById<TextView>(R.id.txt_matricula).text = viagem.matricula
+        findViewById<TextView>(R.id.txt_duracao).text = viagem.duracao
+        findViewById<TextView>(R.id.txt_total).text = "${viagem.capturas.sumOf { captura -> captura.kg }} kg"
+        findViewById<TextView>(R.id.txt_zona).text = viagem.zona
+        findViewById<TextView>(R.id.txt_titulo_capturas).text = "Capturas (${viagem.capturas.size})"
 
         // Uma linha (item_captura) por captura.
         val lista = findViewById<LinearLayout>(R.id.lista_capturas)
-        v.capturas.forEach { c ->
+        viagem.capturas.forEach { captura ->
             val linha = LayoutInflater.from(this).inflate(R.layout.item_captura, lista, false)
-            linha.findViewById<TextView>(R.id.it_nome).text = c.especie
-            linha.findViewById<TextView>(R.id.it_kg).text = "${c.kg} kg"
-            linha.findViewById<TextView>(R.id.it_detalhe).text = c.detalhe
+            linha.findViewById<TextView>(R.id.it_nome).text = captura.especie
+            linha.findViewById<TextView>(R.id.it_kg).text = "${captura.kg} kg"
+            linha.findViewById<TextView>(R.id.it_detalhe).text = captura.detalhe
             lista.addView(linha)
         }
     }
