@@ -66,7 +66,7 @@ class CriarContaActivity : BaseActivity() {
                 bd.collection("info_clientes").add(info_utilizador)
 
             } else{
-                Toast.makeText(application, "Preencha os campos!", Toast.LENGTH_LONG).show()
+                Toast.makeText(application, "Preencha todos os campos!", Toast.LENGTH_LONG).show()
             }
 
 
