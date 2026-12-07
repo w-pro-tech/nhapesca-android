@@ -53,6 +53,36 @@ class criar_conta_pescador : AppCompatActivity() {
 
                 auth.createUserWithEmailAndPassword(email, palavrapasse).addOnCompleteListener(this){ task ->
                     if (task.isSuccessful){
+
+                        //nta pega userId
+                        val userId = task.result?.user?.uid
+
+                        val info_utilizador = hashMapOf(
+                            "perfil" to "pescador",
+                            "email" to email,
+                            "nome" to nomeUtilizador,
+                            "telefone" to telefone,
+                            "numeroLicensa" to numeroLicensa,
+                            "anosXP" to anosXP
+                        )
+
+                        //nta guardal na collection utilizadores ku userId como id de documento
+                        if(userId != null){
+
+                            bd.collection("utilizadores").document(userId).set(info_utilizador)
+                                .addOnSuccessListener {
+                                    Toast.makeText(this, "Registado!", Toast.LENGTH_LONG).show()
+                                }
+                                .addOnFailureListener {
+                                    Toast.makeText(this, "Não foi possível registar", Toast.LENGTH_LONG).show()
+                                }
+
+                            startActivity(Intent(this, destino)
+                                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or
+                                        Intent.FLAG_ACTIVITY_CLEAR_TASK))
+                        }
+
+
                         Toast.makeText(this, "Registado", Toast.LENGTH_LONG).show()
 
                         startActivity(Intent(this, destino)
@@ -63,18 +93,9 @@ class criar_conta_pescador : AppCompatActivity() {
                     }
                 }
 
-                val info_utilizador = hashMapOf(
-                    "nome" to nomeUtilizador,
-                    "telefone" to telefone,
-                    "numeroLicensa" to numeroLicensa,
-                    "anosXP" to anosXP
-                )
-
-
-                bd.collection("info_pescadores").add(info_utilizador)
-
-
-            startActivity(Intent(this, destino).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
+           // startActivity(Intent(this, destino).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
+        } else{
+                Toast.makeText(application, "Preencha todos os campos!", Toast.LENGTH_LONG).show()
         }
     }
 }

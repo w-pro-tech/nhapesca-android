@@ -53,31 +53,46 @@ class criar_conta_comerciante : AppCompatActivity() {
 
                 auth.createUserWithEmailAndPassword(email, palavrapasse).addOnCompleteListener(this){ task ->
                     if (task.isSuccessful){
-                        Toast.makeText(this, "Registado", Toast.LENGTH_LONG).show()
 
-                        startActivity(Intent(this, destino)
-                            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or
-                                    Intent.FLAG_ACTIVITY_CLEAR_TASK))
+                        //nta pega userId
+                        val userId = task.result?.user?.uid
+
+
+                        val info_utilizador = hashMapOf(
+                            "perfil" to "comerciante",
+                            "email" to email,
+                            "nome" to nomeUtilizador,
+                            "telefone" to telefone,
+                            "nif" to nif,
+                            "localizacao" to localizacao
+                        )
+
+                        //nta guardal na collection utilizadores ku userId como id de documento
+                        if(userId != null){
+
+                            bd.collection("utilizadores").document(userId).set(info_utilizador)
+                                .addOnSuccessListener {
+                                    Toast.makeText(this, "Registado!", Toast.LENGTH_LONG).show()
+                                }
+                                .addOnFailureListener {
+                                    Toast.makeText(this, "Não foi possível registar", Toast.LENGTH_LONG).show()
+                                }
+
+                            startActivity(Intent(this, destino)
+                                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or
+                                        Intent.FLAG_ACTIVITY_CLEAR_TASK))
+                        }
+
                     } else{
                         Toast.makeText(this, "Não foi possível registar", Toast.LENGTH_LONG).show()
                     }
                 }
 
-                val info_utilizador = hashMapOf(
-                    "nome" to nomeUtilizador,
-                    "telefone" to telefone,
-                    "nif" to nif,
-                    "localizacao" to localizacao
-                )
-
-
-                bd.collection("info_comerciantes").add(info_utilizador)
-
             } else{
-                Toast.makeText(application, "Preencha os campos!", Toast.LENGTH_LONG).show()
+                Toast.makeText(application, "Preencha todos os campos!", Toast.LENGTH_LONG).show()
             }
 
-            startActivity(Intent(this, destino).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
+            //startActivity(Intent(this, destino).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
         }
 
     }

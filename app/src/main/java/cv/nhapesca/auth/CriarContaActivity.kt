@@ -48,6 +48,34 @@ class CriarContaActivity : BaseActivity() {
 
                 auth.createUserWithEmailAndPassword(email, palavrapasse).addOnCompleteListener(this){ task ->
                     if (task.isSuccessful){
+
+
+                        //nta pega userId
+                        val userId = task.result?.user?.uid
+
+                        val info_utilizador = hashMapOf(
+                            "perfil" to "cliente",
+                            "email" to email,
+                            "nome" to nomeUtilizador,
+                            "telefone" to telefone
+                        )
+
+                        //nta guardal na collection utilizadores ku userId como id de documento
+                        if(userId != null){
+
+                            bd.collection("utilizadores").document(userId).set(info_utilizador)
+                                .addOnSuccessListener {
+                                    Toast.makeText(this, "Registado!", Toast.LENGTH_LONG).show()
+                                }
+                                .addOnFailureListener {
+                                    Toast.makeText(this, "Não foi possível registar", Toast.LENGTH_LONG).show()
+                                }
+
+                            startActivity(Intent(this, destino)
+                                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or
+                                        Intent.FLAG_ACTIVITY_CLEAR_TASK))
+                        }
+
                         Toast.makeText(this, "Registado", Toast.LENGTH_LONG).show()
 
                         startActivity(Intent(this, destino)
@@ -58,19 +86,12 @@ class CriarContaActivity : BaseActivity() {
                     }
                 }
 
-                val info_utilizador = hashMapOf(
-                    "nome" to nomeUtilizador,
-                    "telefone" to telefone
-                )
-
-                bd.collection("info_clientes").add(info_utilizador)
-
             } else{
                 Toast.makeText(application, "Preencha todos os campos!", Toast.LENGTH_LONG).show()
             }
 
 
-            startActivity(Intent(this, destino).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
+           // startActivity(Intent(this, destino).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
         }
 
     }

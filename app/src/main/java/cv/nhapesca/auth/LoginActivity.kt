@@ -6,6 +6,7 @@ import android.view.View
 import android.widget.EditText
 import android.widget.Toast
 import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.firestore.FirebaseFirestore
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 import cv.nhapesca.cliente.MercadoActivity
@@ -36,7 +37,32 @@ class LoginActivity : BaseActivity() {
                 auth.signInWithEmailAndPassword(email, palavrapasse)
                     .addOnCompleteListener(this) { task ->
                         if (task.isSuccessful){
-                            entrar(MercadoActivity::class.java)
+
+                            val db = FirebaseFirestore.getInstance()
+
+                            //nta pega userId atual de kel login
+                            val userId = auth.currentUser?.uid
+
+                            if(userId != null){
+                                //nta bai na collection utilizadores nta filtra pa documento ku kel userId
+                                db.collection("utilizadores").document(userId).get()
+                                    .addOnSuccessListener { document ->
+                                        if (document != null && document.exists()){
+                                            //nta pega perfil
+                                            val perfil = document.getString("perfil")
+
+                                            when(perfil){
+                                                "pescador" -> entrar(InicioPescadorActivity::class.java)
+
+                                                 "comerciante" -> entrar(LotesActivity::class.java)
+
+                                                "cliente" -> entrar(MercadoActivity::class.java)
+
+                                                else -> Toast.makeText(this, "Erro!", Toast.LENGTH_LONG).show()
+                                            }
+                                        }
+                                    }
+                            }
                         } else{
                             Toast.makeText(this, "Email ou Senha incorreta", Toast.LENGTH_LONG).show()
                         }
