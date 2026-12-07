@@ -12,7 +12,7 @@ import cv.nhapesca.vendedor.LotesActivity
 /** Criar conta, passo 2: dados de acesso. O perfil vem do passo 1 (EscolherPerfilActivity). */
 class CriarContaActivity : BaseActivity() {
 
-    // private
+    // privat
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
