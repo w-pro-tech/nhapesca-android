@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "558710725760",
+    "project_id": "nhapesca",
+    "storage_bucket": "nhapesca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558710725760:android:4cc0c689bb12d3e218da65",
+        "android_client_info": {
+          "package_name": "cv.nhapesca"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlBwA6_BAoZsfUyspgIAR8Evlk7iW9WEo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
