@@ -13,7 +13,10 @@ class OnboardingActivity : BaseActivity() {
         setContentView(R.layout.activity_onboarding)
 
         findViewById<View>(R.id.btn_comecar).setOnClickListener {
-            startActivity(Intent(this, CriarContaActivity::class.java))
+
+            //linsin prumero eh ten k bai pa menu de escodje kal perfil q cre!!
+           // startActivity(Intent(this, CriarContaActivity::class.java))
+            startActivity(Intent(this, EscolherPerfilActivity::class.java))
         }
         findViewById<View>(R.id.btn_ja_tenho_conta).setOnClickListener {
             startActivity(Intent(this, LoginActivity::class.java))
