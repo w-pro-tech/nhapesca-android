@@ -8,6 +8,9 @@ import cv.nhapesca.base.BaseActivity
 
 /** Onboarding. */
 class OnboardingActivity : BaseActivity() {
+
+    // privvate
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_onboarding)
