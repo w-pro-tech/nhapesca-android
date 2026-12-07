@@ -2,7 +2,14 @@ package cv.nhapesca.auth
 
 import android.content.Intent
 import android.os.Bundle
+import android.util.Log
 import android.view.View
+import android.widget.EditText
+import android.widget.Toast
+import com.google.firebase.Firebase
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.firestore.FirebaseFirestore
+import com.google.firebase.firestore.firestore
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
 import cv.nhapesca.cliente.MercadoActivity
@@ -12,9 +19,15 @@ import cv.nhapesca.vendedor.LotesActivity
 /** Criar conta, passo 2: dados de acesso. O perfil vem do passo 1 (EscolherPerfilActivity). */
 class CriarContaActivity : BaseActivity() {
 
+    private lateinit var auth: FirebaseAuth
+    private lateinit var bd: FirebaseFirestore
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_criar_conta)
+
+        auth = FirebaseAuth.getInstance()
+        bd = Firebase.firestore
 
         findViewById<View>(R.id.btn_voltar).setOnClickListener { finish() }
 
@@ -24,8 +37,41 @@ class CriarContaActivity : BaseActivity() {
             EscolherPerfilActivity.COMERCIANTE -> LotesActivity::class.java
             else -> MercadoActivity::class.java
         }
+
         findViewById<View>(R.id.btn_criar).setOnClickListener {
+            val nomeUtilizador = findViewById<EditText>(R.id.campo_nome).text.toString()
+            val email = findViewById<EditText>(R.id.campo_email).text.toString()
+            val telefone = findViewById<EditText>(R.id.campo_telefone).text.toString()
+            val palavrapasse = findViewById<EditText>(R.id.campo_senha).text.toString()
+
+            if (!nomeUtilizador.isEmpty() && !email.isEmpty() && !telefone.isEmpty() && !palavrapasse.isEmpty()){
+
+                auth.createUserWithEmailAndPassword(email, palavrapasse).addOnCompleteListener(this){ task ->
+                    if (task.isSuccessful){
+                        Toast.makeText(this, "Registado", Toast.LENGTH_LONG).show()
+
+                        startActivity(Intent(this, destino)
+                            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or
+                                    Intent.FLAG_ACTIVITY_CLEAR_TASK))
+                    } else{
+                        Toast.makeText(this, "Não foi possível registar", Toast.LENGTH_LONG).show()
+                    }
+                }
+
+                val info_utilizador = hashMapOf(
+                    "nome" to nomeUtilizador,
+                    "telefone" to telefone
+                )
+
+                bd.collection("utilizadores").add(info_utilizador)
+
+            } else{
+                Toast.makeText(application, "Preencha os campos!", Toast.LENGTH_LONG).show()
+            }
+
+
             startActivity(Intent(this, destino).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
         }
+
     }
 }
