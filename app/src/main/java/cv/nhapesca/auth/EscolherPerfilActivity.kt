@@ -3,10 +3,28 @@ package cv.nhapesca.auth
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
+import android.widget.Toast
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
+import cv.nhapesca.criar_conta_comerciante
+import cv.nhapesca.criar_conta_pescador
 
 /** Criar conta, passo 1: escolher o perfil e avançar para o formulário. */
+
+
+/**
+ * linssin nu tem k gera um espécie de time exato k conta foi criado (opcional)
+ *
+ *
+ * na comereciante nu ta pui campos: nome empresa, nif, localizacao
+ *
+ * na pescador: numeroLicensa, anosExperiencia
+ *
+ *
+ *
+ *
+ *
+ */
 class EscolherPerfilActivity : BaseActivity() {
 
     private class Opcao(val perfil: String, val card: Int, val icone: Int, val radio: Int)
@@ -21,13 +39,26 @@ class EscolherPerfilActivity : BaseActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
+
         setContentView(R.layout.activity_escolher_perfil)
 
         findViewById<View>(R.id.btn_voltar).setOnClickListener { finish() }
         opcoes.forEach { opcao -> findViewById<View>(opcao.card).setOnClickListener { escolher(opcao.perfil) } }
 
         findViewById<View>(R.id.btn_avancar).setOnClickListener {
-            startActivity(Intent(this, CriarContaActivity::class.java).putExtra(EXTRA_PERFIL, escolhido))
+            //linssin dependendo de perfil q scodje
+
+            if (escolhido == CLIENTE) {
+                startActivity(Intent(this, CriarContaActivity::class.java).putExtra(EXTRA_PERFIL, escolhido))
+            } else if(escolhido ==  PESCADOR) {
+                startActivity(Intent(this, criar_conta_pescador::class.java).putExtra(EXTRA_PERFIL, escolhido))
+            } else if(escolhido == COMERCIANTE) {
+                startActivity(Intent(this, criar_conta_comerciante::class.java).putExtra(EXTRA_PERFIL, escolhido))
+            } else {
+                Toast.makeText(this, "Esoclha um tipo de perfil.", Toast.LENGTH_SHORT).show()
+            }
+            //startActivity(Intent(this, CriarContaActivity::class.java).putExtra(EXTRA_PERFIL, escolhido))
         }
     }
 
@@ -43,10 +74,15 @@ class EscolherPerfilActivity : BaseActivity() {
         findViewById<View>(R.id.btn_avancar).apply { isEnabled = true; alpha = 1f }
     }
 
+
+
     companion object {
         const val EXTRA_PERFIL = "perfil"
         const val PESCADOR = "pescador"
         const val COMERCIANTE = "comerciante"
         const val CLIENTE = "cliente"
     }
+
+
+
 }

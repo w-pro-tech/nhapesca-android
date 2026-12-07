@@ -63,7 +63,7 @@ class CriarContaActivity : BaseActivity() {
                     "telefone" to telefone
                 )
 
-                bd.collection("utilizadores").add(info_utilizador)
+                bd.collection("info_clientes").add(info_utilizador)
 
             } else{
                 Toast.makeText(application, "Preencha os campos!", Toast.LENGTH_LONG).show()
