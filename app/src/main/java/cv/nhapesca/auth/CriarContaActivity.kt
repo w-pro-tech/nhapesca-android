@@ -76,11 +76,6 @@ class CriarContaActivity : BaseActivity() {
                                         Intent.FLAG_ACTIVITY_CLEAR_TASK))
                         }
 
-                        Toast.makeText(this, "Registado", Toast.LENGTH_LONG).show()
-
-                        startActivity(Intent(this, destino)
-                            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or
-                                    Intent.FLAG_ACTIVITY_CLEAR_TASK))
                     } else{
                         Toast.makeText(this, "Não foi possível registar", Toast.LENGTH_LONG).show()
                     }

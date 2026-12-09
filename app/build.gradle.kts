@@ -42,10 +42,11 @@ android {
 
 
 dependencies {
-    implementation(platform("com.google.firebase:firebase-bom:34.12.0"))
+
     //SDk do real time database no projeto Android Studio
     implementation("com.google.firebase:firebase-auth")
-    implementation(platform("com.google.firebase:firebase-bom:32.8.0"))
+    //implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
+    implementation(platform("com.google.firebase:firebase-bom:33.10.0"))
     implementation("com.google.firebase:firebase-firestore")
     implementation(libs.androidx.activity.ktx)
     implementation(libs.androidx.appcompat)
