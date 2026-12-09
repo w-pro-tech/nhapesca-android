@@ -43,6 +43,7 @@ class LoginActivity : BaseActivity() {
                             //nta pega userId atual de kel login
                             val userId = auth.currentUser?.uid
 
+
                             if(userId != null){
                                 //nta bai na collection utilizadores nta filtra pa documento ku kel userId
                                 db.collection("utilizadores").document(userId).get()

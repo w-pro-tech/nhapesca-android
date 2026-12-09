@@ -67,7 +67,9 @@ class criar_conta_pescador : AppCompatActivity() {
                         //nta guardal na collection utilizadores ku userId como id de documento
                         if(userId != null){
 
+
                             bd.collection("utilizadores").document(userId).set(info_utilizador)
+
                                 .addOnSuccessListener {
                                     Toast.makeText(this, "Registado!", Toast.LENGTH_LONG).show()
                                 }
