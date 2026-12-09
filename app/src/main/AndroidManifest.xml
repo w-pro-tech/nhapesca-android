@@ -88,11 +88,11 @@
             android:windowSoftInputMode="adjustResize" />
         <activity android:name=".vendedor.PerfilVendedorActivity" />
         <activity
-            android:name=".criar_conta_comerciante"
+            android:name=".auth.criar_conta_comerciante"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".criar_conta_pescador"
+            android:name=".auth.criar_conta_pescador"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>

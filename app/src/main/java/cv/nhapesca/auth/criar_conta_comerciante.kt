@@ -1,4 +1,4 @@
-package cv.nhapesca
+package cv.nhapesca.auth
 
 import android.content.Intent
 import android.os.Bundle
@@ -7,13 +7,11 @@ import android.widget.EditText
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import com.google.firebase.Firebase
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.firestore
-import cv.nhapesca.auth.EscolherPerfilActivity
+import cv.nhapesca.R
 import cv.nhapesca.cliente.MercadoActivity
 import cv.nhapesca.pescador.InicioPescadorActivity
 import cv.nhapesca.vendedor.LotesActivity

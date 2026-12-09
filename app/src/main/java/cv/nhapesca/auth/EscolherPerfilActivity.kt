@@ -6,8 +6,6 @@ import android.view.View
 import android.widget.Toast
 import cv.nhapesca.R
 import cv.nhapesca.base.BaseActivity
-import cv.nhapesca.criar_conta_comerciante
-import cv.nhapesca.criar_conta_pescador
 
 /** Criar conta, passo 1: escolher o perfil e avançar para o formulário. */
 
