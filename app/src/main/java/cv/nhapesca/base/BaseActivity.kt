@@ -14,15 +14,7 @@ import cv.nhapesca.R
 /** Um separador da barra inferior: texto, ícone e Activity de destino. */
 data class Separador(val rotulo: String, val icone: Int, val destino: Class<*>)
 
-/**
- * Base de todas as Activities da app.
- *
- * Convenção dos layouts (para esta classe funcionar):
- *  - a raiz tem o id "raiz";
- *  - o cabeçalho (opcional) é <include layout="@layout/header_app"/>;
- *  - a barra inferior (opcional) é <include layout="@layout/bottom_bar"/>;
- *  - sem cabeçalho, a primeira View pode ser uma faixa azul com o id "barra_estado".
- */
+
 abstract class BaseActivity : AppCompatActivity() {
 
     override fun setContentView(layoutResID: Int) {
