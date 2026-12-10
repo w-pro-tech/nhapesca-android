@@ -346,6 +346,7 @@
                             android:textStyle="bold" />
 
                         <TextView
+                            android:id="@+id/nomeBarco"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:text="Sodade"
@@ -395,6 +396,7 @@
                             android:textSize="14sp" />
 
                         <TextView
+                            android:id="@+id/comprimentobarco"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="2dp"
@@ -419,6 +421,7 @@
                             android:textSize="14sp" />
 
                         <TextView
+                            android:id="@+id/capMax"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="2dp"
